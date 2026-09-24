@@ -67,6 +67,7 @@ Preserve creator enrichment off the first-image critical path, full uncapped gal
 - [D-081834ba59340525ee57](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#d-081834ba59340525ee57) - Detect broad home/profile/browser/session/Discord/token path access patterns.
 - [D-04750a5d1430d5302e84](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#d-04750a5d1430d5302e84) - old Windows/UWP development-folder discovery only when user points Enderloom at legitimate local content.
 - [D-d6ed79500bd6c53df16d](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#d-d6ed79500bd6c53df16d) - Record source/provider/license/permission where known.
+- [D-828742cb69bccebbcad6](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#d-828742cb69bccebbcad6) - A logical mod/project appearing on multiple providers must show as one canonical favorite card with provider badges/source options, matching the rest of Enderloom&#x27;s cross...
 - [D-0cafc4fc4d4c19e94ca2](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#d-0cafc4fc4d4c19e94ca2) - Exact project/source links.
 - [D-484306048f65a7aa2d22](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#d-484306048f65a7aa2d22) - Source health / refresh behavior.
 - [D-e5240a891601b8ce27d1](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#d-e5240a891601b8ce27d1) - Enderloom&#x27;s research/media architecture must remain broad and provider-aware rather than CurseForge-only.
