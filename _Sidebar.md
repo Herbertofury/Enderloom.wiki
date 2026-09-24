@@ -1,0 +1,25 @@
+## Enderloom
+
+[Home](https://github.com/Herbertofury/Enderloom/wiki/Home)
+
+[Execution checklist](https://github.com/Herbertofury/Enderloom/wiki/Checklist)
+
+- [Complete Advent of Ascension](https://github.com/Herbertofury/Enderloom/wiki/Advent-of-Ascension)
+- [Beautiful unified studio](https://github.com/Herbertofury/Enderloom/wiki/Studio)
+- [Authoring and real assets](https://github.com/Herbertofury/Enderloom/wiki/Creation-and-Assets)
+- [Universal conversion engine](https://github.com/Herbertofury/Enderloom/wiki/Conversion)
+- [Dependencies and shared operations](https://github.com/Herbertofury/Enderloom/wiki/Dependencies-and-Recovery)
+- [Repair and forensics](https://github.com/Herbertofury/Enderloom/wiki/Repair-and-Diagnostics)
+- [Native testing and control plane](https://github.com/Herbertofury/Enderloom/wiki/Testing-and-Proof)
+- [Performance without loss](https://github.com/Herbertofury/Enderloom/wiki/Performance)
+- [Discovery, favorites and content](https://github.com/Herbertofury/Enderloom/wiki/Library-and-Discovery)
+- [Launcher, accounts and instances](https://github.com/Herbertofury/Enderloom/wiki/Launcher-and-Instances)
+- [Configuration, hotkeys and progression](https://github.com/Herbertofury/Enderloom/wiki/Configuration-and-Hotkeys)
+- [Worlds, servers and migration](https://github.com/Herbertofury/Enderloom/wiki/Worlds-and-Servers)
+- [AI operator and evidence brain](https://github.com/Herbertofury/Enderloom/wiki/AI-and-Evidence)
+- [Knowledge and compatibility](https://github.com/Herbertofury/Enderloom/wiki/Knowledge-and-Compatibility)
+- [Security, preservation and release](https://github.com/Herbertofury/Enderloom/wiki/Quality-and-Release)
+
+[Architecture](https://github.com/Herbertofury/Enderloom/wiki/Architecture) / [Ecosystem](https://github.com/Herbertofury/Enderloom/wiki/Ecosystem)
+
+[Source map](https://github.com/Herbertofury/Enderloom/wiki/Source-Map) / [Working agreement](https://github.com/Herbertofury/Enderloom/wiki/Working-Agreement)
