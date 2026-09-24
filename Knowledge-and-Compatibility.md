@@ -25,3 +25,13 @@
 [**KNOW-05**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#know-05) - Keep provider/tool/schema/contract registries extensible, versioned, cached and on-demand with pagination/rights/health/provenance and unknown-versus-absent states; no hidden polling watchdog.
 
 **[Every linked source clause](https://github.com/Herbertofury/Enderloom/wiki/Sources-KNOW)** / **[Source manifest](https://github.com/Herbertofury/Enderloom/wiki/Source-Map)**
+
+## Detailed acceptance from your specifications
+
+Every source task and binding clause has its own tracked entry, rather than disappearing into the heading above.
+
+- [KNOW-01 - Premium in-app Wiki](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-KNOW#know-01-details): 17 source details.
+- [KNOW-02 - Why installed and contextual explanations](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-KNOW#know-02-details): 20 source details.
+- [KNOW-03 - Adaptive ecosystem contracts](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-KNOW#know-03-details): 15 source details.
+- [KNOW-04 - Compatibility execution and matrix](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-KNOW#know-04-details): 61 source details.
+- [KNOW-05 - Source refresh and typed extensions](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-KNOW#know-05-details): 8 source details.

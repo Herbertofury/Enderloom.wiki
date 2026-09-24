@@ -37,3 +37,16 @@
 [**FIX-08**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#fix-08) - Every nontrivial verified fix becomes a scoped reusable transformation/incident recipe with negative regressions, applicability/invalidation and clean replay; no hidden hand-patched outputs.
 
 **[Every linked source clause](https://github.com/Herbertofury/Enderloom/wiki/Sources-FIX)** / **[Source manifest](https://github.com/Herbertofury/Enderloom/wiki/Source-Map)**
+
+## Detailed acceptance from your specifications
+
+Every source task and binding clause has its own tracked entry, rather than disappearing into the heading above.
+
+- [FIX-01 - Root-cause repair workflow](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-FIX#fix-01-details): 45 source details.
+- [FIX-02 - Reusable diagnostics adapters](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-FIX#fix-02-details): 25 source details.
+- [FIX-03 - Crash, linkage, data and configuration repair](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-FIX#fix-03-details): 90 source details.
+- [FIX-04 - Freeze, lock and concurrency forensics](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-FIX#fix-04-details): 32 source details.
+- [FIX-05 - Heap and memory-leak diagnosis](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-FIX#fix-05-details): 12 source details.
+- [FIX-06 - Black Box incident timeline](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-FIX#fix-06-details): 5 source details.
+- [FIX-07 - Dependency-safe bisect and reproducer](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-FIX#fix-07-details): 27 source details.
+- [FIX-08 - Generalized repair knowledge](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-FIX#fix-08-details): 4 source details.

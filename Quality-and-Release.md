@@ -25,3 +25,13 @@
 [**SHIP-05**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#ship-05) - Preserve IDs/jobs/checkpoints, mutate-test-checkpoint, repair after two unchanged failures via a new route, reopen invalid proof and keep required blocked work incomplete; no status ceremony instead of implementation.
 
 **[Every linked source clause](https://github.com/Herbertofury/Enderloom/wiki/Sources-SHIP)** / **[Source manifest](https://github.com/Herbertofury/Enderloom/wiki/Source-Map)**
+
+## Detailed acceptance from your specifications
+
+Every source task and binding clause has its own tracked entry, rather than disappearing into the heading above.
+
+- [SHIP-01 - Supply-chain and untrusted input safety](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-SHIP#ship-01-details): 84 source details.
+- [SHIP-02 - Preserved product boundaries](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-SHIP#ship-02-details): 47 source details.
+- [SHIP-03 - Platform, locale and accessibility finish](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-SHIP#ship-03-details): 18 source details.
+- [SHIP-04 - Complete reproducible release](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-SHIP#ship-04-details): 43 source details.
+- [SHIP-05 - Continuity, convergence and honest status](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-SHIP#ship-05-details): 25 source details.

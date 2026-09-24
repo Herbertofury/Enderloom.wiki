@@ -29,3 +29,14 @@
 [**PLAY-06**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#play-06) - Provide authorized export/import/delta/share workflows from stable identities and hashes while preserving local overlays; do not impersonate proprietary cloud features.
 
 **[Every linked source clause](https://github.com/Herbertofury/Enderloom/wiki/Sources-PLAY)** / **[Source manifest](https://github.com/Herbertofury/Enderloom/wiki/Source-Map)**
+
+## Detailed acceptance from your specifications
+
+Every source task and binding clause has its own tracked entry, rather than disappearing into the heading above.
+
+- [PLAY-01 - External-launcher connection in place](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PLAY#play-01-details): 54 source details.
+- [PLAY-02 - Instance creation and organization](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PLAY#play-02-details): 59 source details.
+- [PLAY-03 - Secure Microsoft accounts and appearance](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PLAY#play-03-details): 19 source details.
+- [PLAY-04 - Java, loaders and real launch](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PLAY#play-04-details): 80 source details.
+- [PLAY-05 - Instance update and maintenance](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PLAY#play-05-details): 14 source details.
+- [PLAY-06 - Native sharing and pack distribution](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PLAY#play-06-details): 16 source details.

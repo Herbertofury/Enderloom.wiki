@@ -23,3 +23,10 @@
 [Architecture](https://github.com/Herbertofury/Enderloom/wiki/Architecture) / [Ecosystem](https://github.com/Herbertofury/Enderloom/wiki/Ecosystem)
 
 [Source map](https://github.com/Herbertofury/Enderloom/wiki/Source-Map) / [Working agreement](https://github.com/Herbertofury/Enderloom/wiki/Working-Agreement)
+
+### Source fidelity
+
+- [Ad-free mod images](https://github.com/Herbertofury/Enderloom/wiki/Media-Integrity)
+- [Site adapters](https://github.com/Herbertofury/Enderloom/wiki/Site-Adapters)
+- [Browser and translation](https://github.com/Herbertofury/Enderloom/wiki/Browser-and-Translation)
+- [Detailed source checklist](https://github.com/Herbertofury/Enderloom/wiki/Detailed-Acceptance)

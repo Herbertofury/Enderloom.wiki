@@ -29,3 +29,14 @@
 [**CONFIG-06**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#config-06) - Analyze quest/recipe/loot/unlock dependencies, detect reachability and progression traps, explain causes and verify fixes in actual gameplay.
 
 **[Every linked source clause](https://github.com/Herbertofury/Enderloom/wiki/Sources-CONFIG)** / **[Source manifest](https://github.com/Herbertofury/Enderloom/wiki/Source-Map)**
+
+## Detailed acceptance from your specifications
+
+Every source task and binding clause has its own tracked entry, rather than disappearing into the heading above.
+
+- [CONFIG-01 - Semantic config intelligence](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-CONFIG#config-01-details): 16 source details.
+- [CONFIG-02 - Config profiles, overlays and repair](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-CONFIG#config-02-details): 28 source details.
+- [CONFIG-03 - Dedicated Hotkeys top-level tab](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-CONFIG#config-03-details): 8 source details.
+- [CONFIG-04 - Data, functions and command debugger](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-CONFIG#config-04-details): 51 source details.
+- [CONFIG-05 - Scripted modpack logic](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-CONFIG#config-05-details): 5 source details.
+- [CONFIG-06 - Progression and softlock intelligence](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-CONFIG#config-06-details): 12 source details.

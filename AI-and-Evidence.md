@@ -33,3 +33,15 @@
 [**AI-07**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#ai-07) - Record model/provider/tool versions, costs/quotas when actually available, iterations/errors/outcomes and quality fixtures; no hidden truncation, fabricated unlimited access or unverified capability claims.
 
 **[Every linked source clause](https://github.com/Herbertofury/Enderloom/wiki/Sources-AI)** / **[Source manifest](https://github.com/Herbertofury/Enderloom/wiki/Source-Map)**
+
+## Detailed acceptance from your specifications
+
+Every source task and binding clause has its own tracked entry, rather than disappearing into the heading above.
+
+- [AI-01 - Authorized provider lanes](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AI#ai-01-details): 57 source details.
+- [AI-02 - Natural-language job compiler](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AI#ai-02-details): 27 source details.
+- [AI-03 - Quarantined changes and repair loop](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AI#ai-03-details): 22 source details.
+- [AI-04 - Approval, privacy and quality controls](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AI#ai-04-details): 8 source details.
+- [AI-05 - Parallel specialists and context reuse](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AI#ai-05-details): 13 source details.
+- [AI-06 - Evidence Brain promotion and rollback](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AI#ai-06-details): 95 source details.
+- [AI-07 - AI evaluation and observability](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AI#ai-07-details): 72 source details.
