@@ -72,7 +72,7 @@ Every source task and binding clause has its own tracked entry, rather than disa
 - [PORT-04 - Exact mappings and symbol truth](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-04-details): 46 source details.
 - [PORT-05 - Source migration and semantic repair](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-05-details): 73 source details.
 - [PORT-06 - Mixin, access and reflection correctness](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-06-details): 52 source details.
-- [PORT-07 - JAR recovery and binary repair](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-07-details): 47 source details.
+- [PORT-07 - JAR recovery and binary repair](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-07-details): 48 source details.
 - [PORT-08 - Modern and historical build matrix](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-08-details): 52 source details.
 - [PORT-09 - Native loader and compatibility modes](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-09-details): 64 source details.
 - [PORT-10 - Complete cross-edition conversion](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-10-details): 59 source details.
