@@ -44,8 +44,8 @@ Every source task and binding clause has its own tracked entry, rather than disa
 
 - [TEST-01 - Deterministic test sandbox](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST#test-01-details): 385 source details.
 - [TEST-02 - Scenario and GameTest compiler](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST#test-02-details): 91 source details.
-- [TEST-03 - Runtime supervision and automation](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST#test-03-details): 123 source details.
-- [TEST-04 - Full CLI, JSON and MCP parity](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST#test-04-details): 232 source details.
+- [TEST-03 - Runtime supervision and automation](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST#test-03-details): 124 source details.
+- [TEST-04 - Full CLI, JSON and MCP parity](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST#test-04-details): 233 source details.
 - [TEST-05 - Artifact-bound native proof](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST#test-05-details): 45 source details.
 - [TEST-06 - Compatibility and hostile fixtures](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST#test-06-details): 20 source details.
 - [TEST-07 - Results and repeatability](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST#test-07-details): 9 source details.

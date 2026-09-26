@@ -71,4 +71,4 @@ Every source task and binding clause has its own tracked entry, rather than disa
 - [DEP-05 - Canonical identity and action registry](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-05-details): 95 source details.
 - [DEP-06 - Staged transactions and concurrent safety](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-06-details): 12 source details.
 - [DEP-07 - Durable jobs and cancellation](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-07-details): 52 source details.
-- [DEP-08 - Adapter proof and truthful failures](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-08-details): 10 source details.
+- [DEP-08 - Adapter proof and truthful failures](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-08-details): 11 source details.
