@@ -60,7 +60,7 @@ Every source task and binding clause has its own tracked entry, rather than disa
 - [MAKE-04 - Entities, bosses and gameplay graphs](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-04-details): 10 source details.
 - [MAKE-05 - Recipes, loot, tags and data editing](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-05-details): 10 source details.
 - [MAKE-06 - World, biome, structure and dimension authoring](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-06-details): 39 source details.
-- [MAKE-07 - Model, UV and texture fidelity](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-07-details): 96 source details.
+- [MAKE-07 - Model, UV and texture fidelity](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-07-details): 97 source details.
 - [MAKE-08 - Animation, Molang, effects and audio](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-08-details): 19 source details.
 - [MAKE-09 - Reference and concept reconstruction](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-09-details): 47 source details.
 - [MAKE-10 - Compound content and ecosystem integration](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-10-details): 29 source details.
