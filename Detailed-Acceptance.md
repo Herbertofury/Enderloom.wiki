@@ -4,7 +4,7 @@
 
 > The actual tasks and binding clauses from the specifications, not just an index of headings.
 
-**5,241 source-task occurrences**, **5,826 unique detail records**, **23 individually named provider families**. Exact duplicate occurrences share a record; short clauses retain context. No fuzzy merging removes qualifiers.
+**5,242 source-task occurrences**, **5,830 unique detail records**, **23 individually named provider families**. Exact duplicate occurrences share a record; short clauses retain context. No fuzzy merging removes qualifiers.
 
 | Workstream | Detailed requirements |
 | :--- | ---: |
@@ -16,7 +16,7 @@
 | [Repair and forensics](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-FIX) | 241 |
 | [Native testing and control plane](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST) | 905 |
 | [Performance without loss](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF) | 348 |
-| [Discovery, favorites and content](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB) | 725 |
+| [Discovery, favorites and content](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB) | 729 |
 | [Launcher, accounts and instances](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PLAY) | 244 |
 | [Configuration, hotkeys and progression](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-CONFIG) | 125 |
 | [Worlds, servers and migration](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-WORLD) | 359 |

@@ -9,13 +9,13 @@
 | Measure | Count |
 | :--- | ---: |
 | Located source documents | 47 |
-| Source lines processed | 36,974 |
-| Non-empty source blocks accounted for | 13,485 |
-| Distinct contextual/exact source blocks | 10,569 |
+| Source lines processed | 36,995 |
+| Non-empty source blocks accounted for | 13,491 |
+| Distinct contextual/exact source blocks | 10,575 |
 | Exact repeated occurrences sharing an identity | 2,916 |
 | Original checked occurrences retained as source claims | 235 |
-| Original unchecked occurrences | 5,006 |
-| Namespaced original task aliases | 477 |
+| Original unchecked occurrences | 5,007 |
+| Namespaced original task aliases | 478 |
 | Canonical outcome progress owners | 118 |
 
 All Markdown/text/JSON sources under `docs/`, excluding generated knowledge pages, are processed without a per-file or per-result cap. This corpus contains the located repository specs, current attached Studio brief and connected Drive lineage snapshots. It does not claim knowledge of files never uploaded, inaccessible private documents, or unpublished local edits. Source coverage is not product completion.
@@ -221,12 +221,12 @@ Bytes: 44,861. Historical checked occurrences: 0.
 
 <a id="s-9eeb62007d"></a>
 <details>
-<summary><strong>ENDERLOOM_GET_DONE_NOW_QOL.md</strong> - 901 lines</summary>
+<summary><strong>ENDERLOOM_GET_DONE_NOW_QOL.md</strong> - 922 lines</summary>
 
 [Open full source](https://github.com/Herbertofury/Enderloom/blob/main/docs/ENDERLOOM_GET_DONE_NOW_QOL.md) | specification
 
-SHA-256: `19c0d84315a70c2cea01d790d34df7a43e03b19fbae1a90eecfed8d5f3e8ff90`  
-Bytes: 70,899. Historical checked occurrences: 0.
+SHA-256: `4fb13824b56e2cfcaebfb611c87c26bb2c54b96a5180c09b66cb187100d900ea`  
+Bytes: 74,180. Historical checked occurrences: 0.
 
 **Outcome owners:** [**AI-03**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#ai-03), [**CONFIG-02**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#config-02), [**CONFIG-03**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#config-03), [**CONFIG-04**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#config-04), [**DEP-05**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#dep-05), [**FIX-03**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#fix-03), [**KNOW-02**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#know-02), [**KNOW-04**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#know-04), [**KNOW-05**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#know-05), [**LIB-01**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#lib-01), [**LIB-02**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#lib-02), [**LIB-03**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#lib-03), [**LIB-04**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#lib-04), [**LIB-05**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#lib-05), [**LIB-06**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#lib-06), [**LIB-07**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#lib-07), [**LIB-08**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#lib-08), [**LIB-09**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#lib-09), [**MAKE-02**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#make-02), [**MAKE-08**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#make-08), [**PERF-03**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#perf-03), [**PLAY-01**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#play-01), [**PLAY-02**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#play-02), [**PLAY-05**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#play-05), [**PORT-07**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#port-07), [**SHIP-01**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#ship-01), [**SHIP-02**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#ship-02), [**SHIP-03**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#ship-03), [**SHIP-05**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#ship-05), [**TEST-03**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#test-03), [**TEST-05**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#test-05), [**UX-01**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#ux-01), [**UX-02**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#ux-02), [**UX-03**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#ux-03), [**UX-04**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#ux-04), [**UX-05**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#ux-05), [**UX-06**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#ux-06), [**UX-07**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#ux-07), [**UX-08**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#ux-08), [**UX-09**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#ux-09), [**UX-10**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#ux-10), [**WORLD-01**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#world-01), [**WORLD-06**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#world-06)
 
