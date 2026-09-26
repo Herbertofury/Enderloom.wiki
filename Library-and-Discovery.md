@@ -55,5 +55,5 @@ Every source task and binding clause has its own tracked entry, rather than disa
 - [LIB-05 - Dedicated Favorites workspace](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-05-details): 140 source details.
 - [LIB-06 - Content lifecycle and provenance](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-06-details): 104 source details.
 - [LIB-07 - Exact versions, freeze and upgrades](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-07-details): 17 source details.
-- [LIB-08 - Provider downloads and account recovery](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-08-details): 106 source details.
-- [LIB-09 - Pack and research interchange](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-09-details): 82 source details.
+- [LIB-08 - Provider downloads and account recovery](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-08-details): 109 source details.
+- [LIB-09 - Pack and research interchange](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-09-details): 83 source details.
