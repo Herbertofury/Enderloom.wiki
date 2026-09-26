@@ -4,20 +4,20 @@
 
 > The actual tasks and binding clauses from the specifications, not just an index of headings.
 
-**5,242 source-task occurrences**, **5,830 unique detail records**, **23 individually named provider families**. Exact duplicate occurrences share a record; short clauses retain context. No fuzzy merging removes qualifiers.
+**5,246 source-task occurrences**, **5,845 unique detail records**, **23 individually named provider families**. Exact duplicate occurrences share a record; short clauses retain context. No fuzzy merging removes qualifiers.
 
 | Workstream | Detailed requirements |
 | :--- | ---: |
 | [Complete Advent of Ascension](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AOA) | 464 |
-| [Beautiful unified studio](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-UX) | 346 |
+| [Beautiful unified studio](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-UX) | 348 |
 | [Authoring and real assets](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE) | 373 |
 | [Universal conversion engine](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT) | 742 |
-| [Dependencies and shared operations](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP) | 315 |
+| [Dependencies and shared operations](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP) | 316 |
 | [Repair and forensics](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-FIX) | 241 |
 | [Native testing and control plane](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST) | 905 |
-| [Performance without loss](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF) | 348 |
-| [Discovery, favorites and content](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB) | 729 |
-| [Launcher, accounts and instances](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PLAY) | 244 |
+| [Performance without loss](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF) | 352 |
+| [Discovery, favorites and content](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB) | 736 |
+| [Launcher, accounts and instances](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PLAY) | 245 |
 | [Configuration, hotkeys and progression](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-CONFIG) | 125 |
 | [Worlds, servers and migration](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-WORLD) | 359 |
 | [AI operator and evidence brain](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AI) | 294 |
