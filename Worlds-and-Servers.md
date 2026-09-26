@@ -39,4 +39,4 @@ Every source task and binding clause has its own tracked entry, rather than disa
 - [WORLD-03 - Whole-modpack migration](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-WORLD#world-03-details): 19 source details.
 - [WORLD-04 - Cross-edition world conversion](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-WORLD#world-04-details): 56 source details.
 - [WORLD-05 - Real server management](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-WORLD#world-05-details): 89 source details.
-- [WORLD-06 - Network, proxy and plugin semantics](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-WORLD#world-06-details): 80 source details.
+- [WORLD-06 - Network, proxy and plugin semantics](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-WORLD#world-06-details): 81 source details.
