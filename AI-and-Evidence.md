@@ -43,5 +43,5 @@ Every source task and binding clause has its own tracked entry, rather than disa
 - [AI-03 - Quarantined changes and repair loop](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AI#ai-03-details): 25 source details.
 - [AI-04 - Approval, privacy and quality controls](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AI#ai-04-details): 9 source details.
 - [AI-05 - Parallel specialists and context reuse](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AI#ai-05-details): 14 source details.
-- [AI-06 - Evidence Brain promotion and rollback](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AI#ai-06-details): 103 source details.
+- [AI-06 - Evidence Brain promotion and rollback](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AI#ai-06-details): 104 source details.
 - [AI-07 - AI evaluation and observability](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AI#ai-07-details): 72 source details.

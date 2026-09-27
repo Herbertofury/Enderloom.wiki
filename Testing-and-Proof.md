@@ -47,6 +47,6 @@ Every source task and binding clause has its own tracked entry, rather than disa
 - [TEST-03 - Runtime supervision and automation](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST#test-03-details): 139 source details.
 - [TEST-04 - Full CLI, JSON and MCP parity](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST#test-04-details): 241 source details.
 - [TEST-05 - Artifact-bound native proof](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST#test-05-details): 60 source details.
-- [TEST-06 - Compatibility and hostile fixtures](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST#test-06-details): 20 source details.
+- [TEST-06 - Compatibility and hostile fixtures](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST#test-06-details): 21 source details.
 - [TEST-07 - Results and repeatability](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST#test-07-details): 10 source details.
 - [TEST-08 - Machine-verifiable release gates](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST#test-08-details): 10 source details.

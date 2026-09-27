@@ -66,15 +66,15 @@
 
 Every source task and binding clause has its own tracked entry, rather than disappearing into the heading above.
 
-- [PORT-01 - Input and source authority](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-01-details): 133 source details.
+- [PORT-01 - Input and source authority](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-01-details): 135 source details.
 - [PORT-02 - Universal semantic representation](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-02-details): 8 source details.
 - [PORT-03 - Live version and toolchain atlas](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-03-details): 128 source details.
-- [PORT-04 - Exact mappings and symbol truth](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-04-details): 59 source details.
+- [PORT-04 - Exact mappings and symbol truth](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-04-details): 60 source details.
 - [PORT-05 - Source migration and semantic repair](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-05-details): 127 source details.
-- [PORT-06 - Mixin, access and reflection correctness](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-06-details): 66 source details.
+- [PORT-06 - Mixin, access and reflection correctness](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-06-details): 68 source details.
 - [PORT-07 - JAR recovery and binary repair](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-07-details): 58 source details.
-- [PORT-08 - Modern and historical build matrix](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-08-details): 59 source details.
-- [PORT-09 - Native loader and compatibility modes](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-09-details): 97 source details.
+- [PORT-08 - Modern and historical build matrix](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-08-details): 60 source details.
+- [PORT-09 - Native loader and compatibility modes](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-09-details): 99 source details.
 - [PORT-10 - Complete cross-edition conversion](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-10-details): 68 source details.
 - [PORT-11 - Authorized server content to native mod](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-11-details): 51 source details.
 - [PORT-12 - Incremental matrix and packaging](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-12-details): 21 source details.
