@@ -4,13 +4,13 @@
 
 > The actual tasks and binding clauses from the specifications, not just an index of headings.
 
-**5,714 source-task occurrences**, **6,649 unique detail records**, **23 individually named provider families**. Exact duplicate occurrences share a record; short clauses retain context. No fuzzy merging removes qualifiers.
+**5,717 source-task occurrences**, **6,657 unique detail records**, **23 individually named provider families**. Exact duplicate occurrences share a record; short clauses retain context. No fuzzy merging removes qualifiers.
 
 | Workstream | Detailed requirements |
 | :--- | ---: |
 | [Complete Advent of Ascension](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AOA) | 554 |
 | [Beautiful unified studio](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-UX) | 409 |
-| [Authoring and real assets](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE) | 440 |
+| [Authoring and real assets](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE) | 448 |
 | [Universal conversion engine](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT) | 965 |
 | [Dependencies and shared operations](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP) | 381 |
 | [Repair and forensics](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-FIX) | 264 |

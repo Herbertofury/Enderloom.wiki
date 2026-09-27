@@ -169,19 +169,19 @@
   - **Accept:** Use visual recipes and structured validated data editors, reference navigation, error repair, target schemas and deterministic datagen without dropping unknown fields.
   - **State:** unverified. **Details:** [28 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-MAKE#make-05); 17 source documents.
 
-**[Open 49 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-06-details)**
+**[Open 51 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-06-details)**
 
 <a id="make-06"></a>
 - [ ] **MAKE-06 - World, biome, structure and dimension authoring**
   - **Accept:** Preview and edit world content with source-linked generation rules, safe native testing and full worldgen/structure/dimension semantics.
-  - **State:** unverified. **Details:** [104 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-MAKE#make-06); 19 source documents.
+  - **State:** unverified. **Details:** [106 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-MAKE#make-06); 19 source documents.
 
-**[Open 128 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-07-details)**
+**[Open 132 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-07-details)**
 
 <a id="make-07"></a>
 - [ ] **MAKE-07 - Model, UV and texture fidelity**
   - **Accept:** Support relevant model codecs, cubes/planes/meshes, hierarchy, pivots/locators, per-face rotated/flipped UVs, texture layers and pixel-correct editing without geometric simplification.
-  - **State:** unverified. **Details:** [302 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-MAKE#make-07); 31 source documents.
+  - **State:** unverified. **Details:** [318 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-MAKE#make-07); 31 source documents.
 
 **[Open 19 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-08-details)**
 
@@ -190,12 +190,12 @@
   - **Accept:** Timeline/scrubbing, easing/interpolation, expressions/scopes, locators, sounds/particles/custom tracks and real audio playback preserve behavior, timing and thread isolation.
   - **State:** unverified. **Details:** [34 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-MAKE#make-08); 14 source documents.
 
-**[Open 48 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-09-details)**
+**[Open 49 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-09-details)**
 
 <a id="make-09"></a>
 - [ ] **MAKE-09 - Reference and concept reconstruction**
   - **Accept:** Lawfully ingest images/GIFs/models/server resources, distinguish observed/inferred/authored facts, reconstruct from multiple views/times, preserve intended Minecraft style and verify native visuals.
-  - **State:** unverified. **Details:** [128 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-MAKE#make-09); 20 source documents.
+  - **State:** unverified. **Details:** [129 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-MAKE#make-09); 20 source documents.
 
 **[Open 29 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-10-details)**
 
@@ -204,12 +204,12 @@
   - **Accept:** Build interacting content families with version-specific integrations, edit/play/rebuild and convert them; a decorative block or asset pack alone is not a complete created mod.
   - **State:** unverified. **Details:** [52 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-MAKE#make-10); 21 source documents.
 
-**[Open 22 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-11-details)**
+**[Open 23 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-11-details)**
 
 <a id="make-11"></a>
 - [ ] **MAKE-11 - Real preview and native comparison**
   - **Accept:** Viewport orbit/pan/zoom, orthographic/perspective, texture/UV/material inspection and native captures use actual project assets; clearly separate preview approximations from native runtime proof.
-  - **State:** unverified. **Details:** [40 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-MAKE#make-11); 22 source documents.
+  - **State:** unverified. **Details:** [45 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-MAKE#make-11); 22 source documents.
 
 ## Universal conversion engine
 
@@ -311,7 +311,7 @@
 <a id="port-14"></a>
 - [ ] **PORT-14 - Ecosystem backend integration**
   - **Accept:** Production-wire selected researched tools or stronger proven equivalents; retain attribution and project-specific permissions, execute comparison fixtures and record exact versions/capabilities/dispositions.
-  - **State:** unverified. **Details:** [19 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PORT#port-14); 6 source documents.
+  - **State:** unverified. **Details:** [22 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PORT#port-14); 6 source documents.
 
 ## Dependencies and shared operations
 
@@ -442,7 +442,7 @@
 <a id="test-01"></a>
 - [ ] **TEST-01 - Deterministic test sandbox**
   - **Accept:** Clone/snapshot only into Enderloom-owned test space, never benchmark live saves; fingerprint full mods/config/world/scenario/Java/loader/hardware conditions.
-  - **State:** unverified. **Details:** [624 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-TEST#test-01); 31 source documents.
+  - **State:** unverified. **Details:** [625 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-TEST#test-01); 32 source documents.
 
 **[Open 93 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST#test-02-details)**
 
@@ -470,7 +470,7 @@
 <a id="test-05"></a>
 - [ ] **TEST-05 - Artifact-bound native proof**
   - **Accept:** Bind native runs/logs/captures to exact hashes/target/dependencies; verify gameplay and persistence, not only build/menu/server-ready or a script named runtime.
-  - **State:** unverified. **Details:** [147 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-TEST#test-05); 33 source documents.
+  - **State:** unverified. **Details:** [148 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-TEST#test-05); 34 source documents.
 
 **[Open 21 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST#test-06-details)**
 
@@ -523,7 +523,7 @@
 <a id="perf-04"></a>
 - [ ] **PERF-04 - Frame-time and GPU lab**
   - **Accept:** Measure distributions/stutters/render-thread/GPU behavior in real native scenarios; fix hot paths without reducing visual fidelity, shaders, distance, geometry or animation cadence.
-  - **State:** unverified. **Details:** [124 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PERF#perf-04); 23 source documents.
+  - **State:** unverified. **Details:** [125 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PERF#perf-04); 24 source documents.
 
 **[Open 10 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF#perf-05-details)**
 
@@ -827,7 +827,7 @@
 <a id="know-01"></a>
 - [ ] **KNOW-01 - Premium in-app Wiki**
   - **Accept:** Build source-grounded project/mod documentation with real media, diagrams, config/hotkey/recipe/progression/evidence links, exports and useful maintenance; this is separate from the GitHub Wiki documenting development.
-  - **State:** unverified. **Details:** [63 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-KNOW#know-01); 21 source documents.
+  - **State:** unverified. **Details:** [64 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-KNOW#know-01); 21 source documents.
 
 **[Open 23 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-KNOW#know-02-details)**
 

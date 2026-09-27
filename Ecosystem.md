@@ -70,6 +70,10 @@
 | [SuperMartijn642/Fusion](https://github.com/SuperMartijn642/Fusion) | Resource models | Additional texture/model-type compatibility lane for generated blocks/items/environments. |
 | [IrisShaders/Iris](https://github.com/IrisShaders/Iris) | PBR/shaders | Shader compatibility and performance lane; preserve rich materials with vanilla fallback. |
 | [minecraft-library/vanilla-reference-harness](https://github.com/minecraft-library/vanilla-reference-harness) | Visual QA | Deterministic real-client reference-render pattern for byte/image-diff regression fixtures. |
+| [jasonjgardner/blockbench-mcp-plugin](https://github.com/jasonjgardner/blockbench-mcp-plugin) | Blockbench automation | Live + headless bbmodel edit/validate/convert/render architecture; GPL source reuse must remain license-compatible. |
+| [sosadly/blockbench-mcp](https://github.com/sosadly/blockbench-mcp) | Blockbench automation | MIT modeling/texture/rig/animation toolset with procedural detail and measurable reference/rig/animation QA gates. |
+| [velthoric/Velthoric](https://github.com/velthoric/Velthoric) | Optional physics | Minecraft Jolt integration challenger for real soft-body/rope/joint workloads; not the default cosmetic motion path. |
+| [stephengold/jolt-jni](https://github.com/stephengold/jolt-jni) | Optional physics | MIT low-level JVM Jolt/V-HACD bindings for capability-selected native physics. |
 | [unnamed/mocha](https://github.com/unnamed/mocha) | Molang | Parser/evaluator/compiler comparisons with state/timing/thread correctness. |
 | [HiveGamesOSS/Chunker](https://github.com/HiveGamesOSS/Chunker) | Worlds | Staged exact-pair world translation, full field reconciliation and rollback. |
 | [kbinani/je2be-core](https://github.com/kbinani/je2be-core) | Worlds | Alternative/differential world backend; never a mod-code translator. |
