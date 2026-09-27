@@ -10,6 +10,8 @@
 
 **[Complete Advent of Ascension](https://github.com/Herbertofury/Enderloom/wiki/Advent-of-Ascension) &nbsp; | &nbsp; [Ship the beautiful studio](https://github.com/Herbertofury/Enderloom/wiki/Studio)**
 
+**[Variant Foundry & High-Fidelity Java Models](https://github.com/Herbertofury/Enderloom/wiki/Variant-Foundry-and-High-Fidelity-Java-Models)**
+
 </div>
 
 ```mermaid
@@ -52,7 +54,7 @@ flowchart LR
 
 ## A checklist that cannot hide the details
 
-**118 canonical outcome owners** connect **53 located source documents** and **12,721 distinct source blocks**. Requirement-level checklists expose their full source details. Exact repeated occurrences share a source record; related specifications point to the same outcome rather than creating another progress checkbox. All original detailed clauses stay available through the [Source map](https://github.com/Herbertofury/Enderloom/wiki/Source-Map).
+**118 canonical outcome owners** connect **53 located source documents** and **12,744 distinct source blocks**. Requirement-level checklists expose their full source details. Exact repeated occurrences share a source record; related specifications point to the same outcome rather than creating another progress checkbox. All original detailed clauses stay available through the [Source map](https://github.com/Herbertofury/Enderloom/wiki/Source-Map).
 
 > [!NOTE]
 > Older specifications contain **235 checked task occurrences**. These remain recorded as historical source claims, not freshly verified app functionality. Current evidence and checkmarks are maintained in [one requirements ledger](https://github.com/Herbertofury/Enderloom/blob/main/docs/knowledge/requirements.json); this documentation build does not certify AoA or the application.
