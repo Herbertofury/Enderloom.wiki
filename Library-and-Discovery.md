@@ -50,10 +50,10 @@ Every source task and binding clause has its own tracked entry, rather than disa
 
 - [LIB-01 - Broad source-aware discovery](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-01-details): 95 source details.
 - [LIB-02 - Correct premium media and trailers](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-02-details): 85 source details.
-- [LIB-03 - Real embedded browser](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-03-details): 89 source details.
+- [LIB-03 - Real embedded browser](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-03-details): 90 source details.
 - [LIB-04 - Catalog-to-instance bridge](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-04-details): 62 source details.
 - [LIB-05 - Dedicated Favorites workspace](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-05-details): 140 source details.
 - [LIB-06 - Content lifecycle and provenance](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-06-details): 106 source details.
 - [LIB-07 - Exact versions, freeze and upgrades](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-07-details): 18 source details.
-- [LIB-08 - Provider downloads and account recovery](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-08-details): 122 source details.
+- [LIB-08 - Provider downloads and account recovery](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-08-details): 123 source details.
 - [LIB-09 - Pack and research interchange](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-09-details): 85 source details.
