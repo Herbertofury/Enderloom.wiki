@@ -31,7 +31,7 @@
 Every source task and binding clause has its own tracked entry, rather than disappearing into the heading above.
 
 - [KNOW-01 - Premium in-app Wiki](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-KNOW#know-01-details): 17 source details.
-- [KNOW-02 - Why installed and contextual explanations](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-KNOW#know-02-details): 21 source details.
+- [KNOW-02 - Why installed and contextual explanations](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-KNOW#know-02-details): 22 source details.
 - [KNOW-03 - Adaptive ecosystem contracts](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-KNOW#know-03-details): 15 source details.
-- [KNOW-04 - Compatibility execution and matrix](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-KNOW#know-04-details): 63 source details.
-- [KNOW-05 - Source refresh and typed extensions](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-KNOW#know-05-details): 10 source details.
+- [KNOW-04 - Compatibility execution and matrix](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-KNOW#know-04-details): 66 source details.
+- [KNOW-05 - Source refresh and typed extensions](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-KNOW#know-05-details): 11 source details.
