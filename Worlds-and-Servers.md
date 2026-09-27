@@ -35,7 +35,7 @@
 Every source task and binding clause has its own tracked entry, rather than disappearing into the heading above.
 
 - [WORLD-01 - World browser and safe editing](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-WORLD#world-01-details): 90 source details.
-- [WORLD-02 - Backups, recovery and Forever Worlds](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-WORLD#world-02-details): 32 source details.
+- [WORLD-02 - Backups, recovery and Forever Worlds](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-WORLD#world-02-details): 33 source details.
 - [WORLD-03 - Whole-modpack migration](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-WORLD#world-03-details): 25 source details.
 - [WORLD-04 - Cross-edition world conversion](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-WORLD#world-04-details): 59 source details.
 - [WORLD-05 - Real server management](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-WORLD#world-05-details): 90 source details.

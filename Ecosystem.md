@@ -65,7 +65,9 @@ Keep MC Mod Porter's separate user grant and attribution. Do not transfer it to 
 - [async-profiler/async-profiler](https://github.com/async-profiler/async-profiler) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#async-profiler-async-profiler).
 - [ATLauncher/ATLauncher](https://github.com/ATLauncher/ATLauncher) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#atlauncher-atlauncher).
 - [azalea-rs/simdnbt](https://github.com/azalea-rs/simdnbt) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#azalea-rs-simdnbt).
+- [AzureDoom/AzureLib](https://github.com/AzureDoom/AzureLib) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#azuredoom-azurelib).
 - [Bawnorton/MixinSquared](https://github.com/Bawnorton/MixinSquared) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#bawnorton-mixinsquared).
+- [bernie-g/geckolib](https://github.com/bernie-g/geckolib) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#bernie-g-geckolib).
 - [BLAKE3-team/BLAKE3](https://github.com/BLAKE3-team/BLAKE3) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#blake3-team-blake3).
 - [bnjbvr/cargo-machete](https://github.com/bnjbvr/cargo-machete) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#bnjbvr-cargo-machete).
 - [booky10/StackDeobfuscator](https://github.com/booky10/StackDeobfuscator) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#booky10-stackdeobfuscator).
@@ -111,6 +113,7 @@ Keep MC Mod Porter's separate user grant and attribution. Do not transfer it to 
 - [FabricMC/unpick](https://github.com/FabricMC/unpick) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#fabricmc-unpick).
 - [facebookresearch/sam2](https://github.com/facebookresearch/sam2) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#facebookresearch-sam2).
 - [Fenixin/Minecraft-Region-Fixer](https://github.com/Fenixin/Minecraft-Region-Fixer) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#fenixin-minecraft-region-fixer).
+- [FiguraMC/Figura](https://github.com/FiguraMC/Figura) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#figuramc-figura).
 - [fjall-rs/fjall](https://github.com/fjall-rs/fjall) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#fjall-rs-fjall).
 - [foyer-rs/foyer](https://github.com/foyer-rs/foyer) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#foyer-rs-foyer).
 - [Fuzss/forge-config-api-port](https://github.com/Fuzss/forge-config-api-port) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#fuzss-forge-config-api-port).
@@ -142,6 +145,7 @@ Keep MC Mod Porter's separate user grant and attribution. Do not transfer it to 
 - [Kira-NT/mc-publish](https://github.com/Kira-NT/mc-publish) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#kira-nt-mc-publish).
 - [KnechtUnrecht/IHP](https://github.com/KnechtUnrecht/IHP) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#knechtunrecht-ihp).
 - [Kobzol/cargo-pgo](https://github.com/Kobzol/cargo-pgo) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#kobzol-cargo-pgo).
+- [KosmX/minecraftPlayerAnimator](https://github.com/KosmX/minecraftPlayerAnimator) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#kosmx-minecraftplayeranimator).
 - [KostromDan/Crash-Assistant](https://github.com/KostromDan/Crash-Assistant) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#kostromdan-crash-assistant).
 - [Kotori316/SLP](https://github.com/Kotori316/SLP) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#kotori316-slp).
 - [Legacy-Fabric/Legacy-Intermediaries](https://github.com/Legacy-Fabric/Legacy-Intermediaries) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#legacy-fabric-legacy-intermediaries).
@@ -267,6 +271,7 @@ Keep MC Mod Porter's separate user grant and attribution. Do not transfer it to 
 - [TheIllusiveC4/Curios](https://github.com/TheIllusiveC4/Curios) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#theillusivec4-curios).
 - [theorzr/portablemc](https://github.com/theorzr/portablemc) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#theorzr-portablemc).
 - [TimStewartJ/TheMightyArchitectury](https://github.com/TimStewartJ/TheMightyArchitectury) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#timstewartj-themightyarchitectury).
+- [tom5454/CustomPlayerModels](https://github.com/tom5454/CustomPlayerModels) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#tom5454-customplayermodels).
 - [Traben-0/Entity_Model_Features](https://github.com/Traben-0/Entity_Model_Features) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#traben-0-entity-model-features).
 - [Traben-0/Entity_Texture_Features](https://github.com/Traben-0/Entity_Texture_Features) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#traben-0-entity-texture-features).
 - [trigram-mrp/fractureiser](https://github.com/trigram-mrp/fractureiser) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#trigram-mrp-fractureiser).

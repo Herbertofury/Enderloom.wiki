@@ -57,11 +57,11 @@ Every source task and binding clause has its own tracked entry, rather than disa
 - [MAKE-01 - Arbitrary native mod creation](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-01-details): 69 source details.
 - [MAKE-02 - Safe visual and code round-tripping](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-02-details): 44 source details.
 - [MAKE-03 - Items, blocks and equipment editors](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-03-details): 5 source details.
-- [MAKE-04 - Entities, bosses and gameplay graphs](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-04-details): 11 source details.
+- [MAKE-04 - Entities, bosses and gameplay graphs](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-04-details): 12 source details.
 - [MAKE-05 - Recipes, loot, tags and data editing](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-05-details): 15 source details.
-- [MAKE-06 - World, biome, structure and dimension authoring](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-06-details): 46 source details.
-- [MAKE-07 - Model, UV and texture fidelity](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-07-details): 108 source details.
+- [MAKE-06 - World, biome, structure and dimension authoring](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-06-details): 47 source details.
+- [MAKE-07 - Model, UV and texture fidelity](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-07-details): 120 source details.
 - [MAKE-08 - Animation, Molang, effects and audio](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-08-details): 19 source details.
 - [MAKE-09 - Reference and concept reconstruction](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-09-details): 48 source details.
 - [MAKE-10 - Compound content and ecosystem integration](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-10-details): 29 source details.
-- [MAKE-11 - Real preview and native comparison](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-11-details): 18 source details.
+- [MAKE-11 - Real preview and native comparison](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-11-details): 21 source details.
