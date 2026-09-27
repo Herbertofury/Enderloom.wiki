@@ -46,7 +46,7 @@ Every source task and binding clause has its own tracked entry, rather than disa
 - [FIX-02 - Reusable diagnostics adapters](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-FIX#fix-02-details): 26 source details.
 - [FIX-03 - Crash, linkage, data and configuration repair](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-FIX#fix-03-details): 103 source details.
 - [FIX-04 - Freeze, lock and concurrency forensics](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-FIX#fix-04-details): 36 source details.
-- [FIX-05 - Heap and memory-leak diagnosis](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-FIX#fix-05-details): 12 source details.
+- [FIX-05 - Heap and memory-leak diagnosis](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-FIX#fix-05-details): 13 source details.
 - [FIX-06 - Black Box incident timeline](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-FIX#fix-06-details): 5 source details.
 - [FIX-07 - Dependency-safe bisect and reproducer](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-FIX#fix-07-details): 27 source details.
 - [FIX-08 - Generalized repair knowledge](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-FIX#fix-08-details): 7 source details.
