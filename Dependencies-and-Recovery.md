@@ -64,11 +64,11 @@ sequenceDiagram
 
 Every source task and binding clause has its own tracked entry, rather than disappearing into the heading above.
 
-- [DEP-01 - Full dependency closure](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-01-details): 74 source details.
+- [DEP-01 - Full dependency closure](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-01-details): 75 source details.
 - [DEP-02 - Automatic safe acquisition](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-02-details): 0 source details.
-- [DEP-03 - Conflict and change-impact graph](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-03-details): 78 source details.
+- [DEP-03 - Conflict and change-impact graph](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-03-details): 81 source details.
 - [DEP-04 - Managed immutable toolchains](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-04-details): 13 source details.
-- [DEP-05 - Canonical identity and action registry](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-05-details): 95 source details.
-- [DEP-06 - Staged transactions and concurrent safety](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-06-details): 12 source details.
-- [DEP-07 - Durable jobs and cancellation](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-07-details): 52 source details.
+- [DEP-05 - Canonical identity and action registry](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-05-details): 100 source details.
+- [DEP-06 - Staged transactions and concurrent safety](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-06-details): 16 source details.
+- [DEP-07 - Durable jobs and cancellation](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-07-details): 55 source details.
 - [DEP-08 - Adapter proof and truthful failures](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-08-details): 11 source details.

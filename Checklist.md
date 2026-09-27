@@ -14,33 +14,33 @@
 
 [A finished original mod, not an endlessly running converter demonstration.](https://github.com/Herbertofury/Enderloom/wiki/Advent-of-Ascension)
 
-**[Open 281 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AOA#aoa-01-details)**
+**[Open 283 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AOA#aoa-01-details)**
 
 <a id="aoa-01"></a>
 - [ ] **AOA-01 - Source lineage and original identity**
   - **Accept:** Use the accepted union of authoritative AoA source and content, retain fingerprints, mod name/public IDs and approved migrations, and continue the active project rather than choosing a smaller branch or renamed fork.
-  - **State:** unverified. **Details:** [651 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-AOA#aoa-01); 32 source documents.
+  - **State:** unverified. **Details:** [667 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-AOA#aoa-01); 33 source documents.
 
 **[Open 25 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AOA#aoa-02-details)**
 
 <a id="aoa-02"></a>
 - [ ] **AOA-02 - Complete semantic port**
   - **Accept:** Complete every requested target's code, registries, loader APIs, networking, optional integrations and persistence through reproducible Enderloom/Dev Kit transformations.
-  - **State:** unverified. **Details:** [87 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-AOA#aoa-02); 28 source documents.
+  - **State:** unverified. **Details:** [88 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-AOA#aoa-02); 29 source documents.
 
-**[Open 25 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AOA#aoa-03-details)**
+**[Open 26 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AOA#aoa-03-details)**
 
 <a id="aoa-03"></a>
 - [ ] **AOA-03 - Complete gameplay and assets**
   - **Accept:** Account for all accepted items, blocks, equipment, skills, progression, dimensions, structures, mobs, bosses, AI, models, animation, audio, particles, recipes, loot and tags; no substitutes, hidden omissions or placeholders.
-  - **State:** unverified. **Details:** [77 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-AOA#aoa-03); 14 source documents.
+  - **State:** unverified. **Details:** [80 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-AOA#aoa-03); 15 source documents.
 
 **[Open 22 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AOA#aoa-04-details)**
 
 <a id="aoa-04"></a>
 - [ ] **AOA-04 - Native gameplay and migration proof**
   - **Accept:** Exercise the full applicable client, dedicated/integrated server, unique mechanics, dimension travel, provider-present/absent and save/restart/migration inventory on the actual packaged artifact.
-  - **State:** unverified. **Details:** [72 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-AOA#aoa-04); 22 source documents.
+  - **State:** unverified. **Details:** [73 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-AOA#aoa-04); 23 source documents.
 
 **[Open 21 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AOA#aoa-05-details)**
 
@@ -54,7 +54,7 @@
 <a id="aoa-06"></a>
 - [ ] **AOA-06 - AoA delivered through the studio**
   - **Accept:** Ship installable complete source/mod outputs and evidence; the real AoA project opens, converts, repairs, builds, play-tests and installs safely through normal studio controls.
-  - **State:** unverified. **Details:** [328 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-AOA#aoa-06); 24 source documents.
+  - **State:** unverified. **Details:** [332 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-AOA#aoa-06); 25 source documents.
 
 ## Beautiful unified studio
 
@@ -88,12 +88,12 @@
   - **Accept:** Global command palette, contextual search, shallow navigation, keyboard alternatives, accurate tooltips, meaningful next actions and exact deep links connect projects, mods, issues, configs, evidence and outputs.
   - **State:** unverified. **Details:** [12 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-UX#ux-04); 9 source documents.
 
-**[Open 59 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-UX#ux-05-details)**
+**[Open 60 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-UX#ux-05-details)**
 
 <a id="ux-05"></a>
 - [ ] **UX-05 - Honest progress and live findings**
   - **Accept:** Real stages/events, task graph, current action, per-item results, repair iterations and useful findings remain visible; logs are secondary and percentages never fabricate knowledge.
-  - **State:** unverified. **Details:** [113 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-UX#ux-05); 18 source documents.
+  - **State:** unverified. **Details:** [114 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-UX#ux-05); 19 source documents.
 
 **[Open 12 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-UX#ux-06-details)**
 
@@ -102,19 +102,19 @@
   - **Accept:** Autosave, undo/redo, dirty-state indicators, snapshots, unsaved-change guards, conflict detection and restart restoration preserve selection, editor tabs, target and job state.
   - **State:** unverified. **Details:** [21 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-UX#ux-06); 6 source documents.
 
-**[Open 67 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-UX#ux-07-details)**
+**[Open 68 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-UX#ux-07-details)**
 
 <a id="ux-07"></a>
 - [ ] **UX-07 - Large-data and bulk usability**
   - **Accept:** Search, counts, filters, sorting, select-all, tagging and batch operations address the entire logical dataset; virtualized views do not cap results or drop errors.
-  - **State:** unverified. **Details:** [90 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-UX#ux-07); 14 source documents.
+  - **State:** unverified. **Details:** [93 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-UX#ux-07); 15 source documents.
 
-**[Open 82 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-UX#ux-08-details)**
+**[Open 84 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-UX#ux-08-details)**
 
 <a id="ux-08"></a>
 - [ ] **UX-08 - Accessible responsive native UI**
   - **Accept:** Verify both themes, contrast/focus/non-color status, screen-reader names, reduced motion, keyboard operation, specified desktop/portrait sizes and scaling without clipping primary actions.
-  - **State:** unverified. **Details:** [131 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-UX#ux-08); 20 source documents.
+  - **State:** unverified. **Details:** [133 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-UX#ux-08); 21 source documents.
 
 **[Open 61 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-UX#ux-09-details)**
 
@@ -176,12 +176,12 @@
   - **Accept:** Preview and edit world content with source-linked generation rules, safe native testing and full worldgen/structure/dimension semantics.
   - **State:** unverified. **Details:** [58 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-MAKE#make-06); 15 source documents.
 
-**[Open 97 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-07-details)**
+**[Open 98 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-07-details)**
 
 <a id="make-07"></a>
 - [ ] **MAKE-07 - Model, UV and texture fidelity**
   - **Accept:** Support relevant model codecs, cubes/planes/meshes, hierarchy, pivots/locators, per-face rotated/flipped UVs, texture layers and pixel-correct editing without geometric simplification.
-  - **State:** unverified. **Details:** [162 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-MAKE#make-07); 25 source documents.
+  - **State:** unverified. **Details:** [163 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-MAKE#make-07); 26 source documents.
 
 **[Open 19 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-08-details)**
 
@@ -190,19 +190,19 @@
   - **Accept:** Timeline/scrubbing, easing/interpolation, expressions/scopes, locators, sounds/particles/custom tracks and real audio playback preserve behavior, timing and thread isolation.
   - **State:** unverified. **Details:** [33 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-MAKE#make-08); 13 source documents.
 
-**[Open 47 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-09-details)**
+**[Open 48 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-09-details)**
 
 <a id="make-09"></a>
 - [ ] **MAKE-09 - Reference and concept reconstruction**
   - **Accept:** Lawfully ingest images/GIFs/models/server resources, distinguish observed/inferred/authored facts, reconstruct from multiple views/times, preserve intended Minecraft style and verify native visuals.
-  - **State:** unverified. **Details:** [115 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-MAKE#make-09); 15 source documents.
+  - **State:** unverified. **Details:** [119 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-MAKE#make-09); 16 source documents.
 
-**[Open 29 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-10-details)**
+**[Open 30 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-10-details)**
 
 <a id="make-10"></a>
 - [ ] **MAKE-10 - Compound content and ecosystem integration**
   - **Accept:** Build interacting content families with version-specific integrations, edit/play/rebuild and convert them; a decorative block or asset pack alone is not a complete created mod.
-  - **State:** unverified. **Details:** [49 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-MAKE#make-10); 19 source documents.
+  - **State:** unverified. **Details:** [50 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-MAKE#make-10); 20 source documents.
 
 **[Open 16 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-11-details)**
 
@@ -215,12 +215,12 @@
 
 [One semantic project; the strongest proven backend for each real target.](https://github.com/Herbertofury/Enderloom/wiki/Conversion)
 
-**[Open 110 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-01-details)**
+**[Open 111 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-01-details)**
 
 <a id="port-01"></a>
 - [ ] **PORT-01 - Input and source authority**
   - **Accept:** Identify repositories/folders/source archives/JARs/Bedrock/plugin packs by real identity and lineage; inventory before execution, deduplicate identical imports and retain originals.
-  - **State:** unverified. **Details:** [201 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PORT#port-01); 27 source documents.
+  - **State:** unverified. **Details:** [208 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PORT#port-01); 28 source documents.
 
 **[Open 7 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-02-details)**
 
@@ -248,7 +248,7 @@
 <a id="port-05"></a>
 - [ ] **PORT-05 - Source migration and semantic repair**
   - **Accept:** Apply structured Java/Kotlin/AST/source-range transformations, version-hop rules, metadata/resources/build/config changes and stronger equivalents; do not trust global text replacement.
-  - **State:** unverified. **Details:** [131 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PORT#port-05); 30 source documents.
+  - **State:** unverified. **Details:** [133 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PORT#port-05); 31 source documents.
 
 **[Open 52 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-06-details)**
 
@@ -257,12 +257,12 @@
   - **Accept:** Remap and prove selectors, injections, locals/slices/ordinals, refmaps, AW/AT/ClassTweaker, interface/enum changes and reflection/MethodHandles in the actual packaged loader.
   - **State:** unverified. **Details:** [94 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PORT#port-06); 20 source documents.
 
-**[Open 49 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-07-details)**
+**[Open 50 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-07-details)**
 
 <a id="port-07"></a>
 - [ ] **PORT-07 - JAR recovery and binary repair**
   - **Accept:** Preserve original binaries, use differential decompilers/remappers/constant evidence, reconcile signatures/control flow/resources and verify signed/multi-release/nested JAR behavior.
-  - **State:** unverified. **Details:** [79 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PORT#port-07); 21 source documents.
+  - **State:** unverified. **Details:** [80 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PORT#port-07); 22 source documents.
 
 **[Open 52 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-08-details)**
 
@@ -317,12 +317,12 @@
 
 [The app finds the requirements and resumes the original job.](https://github.com/Herbertofury/Enderloom/wiki/Dependencies-and-Recovery)
 
-**[Open 74 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-01-details)**
+**[Open 75 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-01-details)**
 
 <a id="dep-01"></a>
 - [ ] **DEP-01 - Full dependency closure**
   - **Accept:** Resolve source/target/transitive/nested/build/runtime/client/server and optional dependencies together, preserving ranges, provider identity, hashes and semantic target-side equivalents.
-  - **State:** unverified. **Details:** [113 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-DEP#dep-01); 25 source documents.
+  - **State:** unverified. **Details:** [116 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-DEP#dep-01); 26 source documents.
 
 **[Open 0 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-02-details)**
 
@@ -331,40 +331,40 @@
   - **Accept:** Fetch ordinary compatible requirements through authorized routes, verify complete bytes, resume interrupted downloads and original jobs; explain provider challenges without bypassing them.
   - **State:** unverified. **Details:** [7 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-DEP#dep-02); 3 source documents.
 
-**[Open 78 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-03-details)**
+**[Open 81 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-03-details)**
 
 <a id="dep-03"></a>
 - [ ] **DEP-03 - Conflict and change-impact graph**
   - **Accept:** Explain diamonds/cycles/conflicts, dependents, world/config/benchmark impact and why a component is installed; no arbitrary replacement, constraint relaxation or silent dependency deletion.
-  - **State:** unverified. **Details:** [115 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-DEP#dep-03); 25 source documents.
+  - **State:** unverified. **Details:** [122 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-DEP#dep-03); 26 source documents.
 
 **[Open 13 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-04-details)**
 
 <a id="dep-04"></a>
 - [ ] **DEP-04 - Managed immutable toolchains**
   - **Accept:** Provision versioned JDKs/Gradle/loaders/tools, single-flight shared downloads and fingerprints, isolate tool versus game runtimes and reuse verified offline cache without developer-global assumptions.
-  - **State:** unverified. **Details:** [16 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-DEP#dep-04); 11 source documents.
+  - **State:** unverified. **Details:** [18 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-DEP#dep-04); 12 source documents.
 
-**[Open 95 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-05-details)**
+**[Open 100 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-05-details)**
 
 <a id="dep-05"></a>
 - [ ] **DEP-05 - Canonical identity and action registry**
   - **Accept:** GUI/CLI/MCP/agents share stable project/artifact/instance/provider identities and typed operations, with no private bypass or duplicate resolver/state owner.
-  - **State:** unverified. **Details:** [128 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-DEP#dep-05); 28 source documents.
+  - **State:** unverified. **Details:** [140 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-DEP#dep-05); 29 source documents.
 
-**[Open 12 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-06-details)**
+**[Open 16 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-06-details)**
 
 <a id="dep-06"></a>
 - [ ] **DEP-06 - Staged transactions and concurrent safety**
   - **Accept:** Use immutable inputs, owned staging, revision/hash guards, atomic promotion, scoped rollback and late-worker rejection; preserve external files and concurrent Codex/user edits.
-  - **State:** unverified. **Details:** [14 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-DEP#dep-06); 12 source documents.
+  - **State:** unverified. **Details:** [25 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-DEP#dep-06); 13 source documents.
 
-**[Open 52 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-07-details)**
+**[Open 55 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-07-details)**
 
 <a id="dep-07"></a>
 - [ ] **DEP-07 - Durable jobs and cancellation**
   - **Accept:** Persist operation/process identities, completed-stage fingerprints, logs, retries and exact next action across restart; cancel only owned work and never promote partial outputs.
-  - **State:** unverified. **Details:** [71 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-DEP#dep-07); 20 source documents.
+  - **State:** unverified. **Details:** [76 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-DEP#dep-07); 21 source documents.
 
 **[Open 11 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-08-details)**
 
@@ -391,26 +391,26 @@
   - **Accept:** Version-aware adapter catalog, analyzer selection, shared evidence and auto-provisioning in owned test clones select appropriate tools for crashes, TPS, FPS, memory and loading.
   - **State:** unverified. **Details:** [49 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-FIX#fix-02); 9 source documents.
 
-**[Open 97 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-FIX#fix-03-details)**
+**[Open 103 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-FIX#fix-03-details)**
 
 <a id="fix-03"></a>
 - [ ] **FIX-03 - Crash, linkage, data and configuration repair**
   - **Accept:** Repair real loader/dependency/Mixin/registration/data/resource/config faults without suppressing diagnostics, wholesale disabling or content deletion.
-  - **State:** unverified. **Details:** [172 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-FIX#fix-03); 28 source documents.
+  - **State:** unverified. **Details:** [183 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-FIX#fix-03); 29 source documents.
 
 **[Open 33 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-FIX#fix-04-details)**
 
 <a id="fix-04"></a>
 - [ ] **FIX-04 - Freeze, lock and concurrency forensics**
   - **Accept:** Correlate threads, dumps, deadlocks/races, locks and runtime phase; repair causal concurrency while preserving semantics, with failing-before/passing-after fixtures.
-  - **State:** unverified. **Details:** [44 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-FIX#fix-04); 15 source documents.
+  - **State:** unverified. **Details:** [45 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-FIX#fix-04); 16 source documents.
 
-**[Open 12 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-FIX#fix-05-details)**
+**[Open 13 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-FIX#fix-05-details)**
 
 <a id="fix-05"></a>
 - [ ] **FIX-05 - Heap and memory-leak diagnosis**
   - **Accept:** Capture useful allocation/retention/GC evidence, reproduce growth and fix ownership/lifecycle leaks with equivalent-work soak validation.
-  - **State:** unverified. **Details:** [17 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-FIX#fix-05); 9 source documents.
+  - **State:** unverified. **Details:** [18 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-FIX#fix-05); 10 source documents.
 
 **[Open 5 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-FIX#fix-06-details)**
 
@@ -449,60 +449,60 @@
 <a id="test-02"></a>
 - [ ] **TEST-02 - Scenario and GameTest compiler**
   - **Accept:** Unify declarative startup/idle/traversal/stress/soak/gameplay scenarios, setup/teardown/assertions, GameTest adapters and deterministic replay across supported targets.
-  - **State:** unverified. **Details:** [143 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-TEST#test-02); 16 source documents.
+  - **State:** unverified. **Details:** [149 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-TEST#test-02); 17 source documents.
 
-**[Open 124 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST#test-03-details)**
+**[Open 127 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST#test-03-details)**
 
 <a id="test-03"></a>
 - [ ] **TEST-03 - Runtime supervision and automation**
   - **Accept:** Control real client/dedicated/integrated/Bedrock processes, commands/RCON, readiness, isolated accounts where appropriate, cancellation and restart with exact process/build identity.
-  - **State:** unverified. **Details:** [216 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-TEST#test-03); 25 source documents.
+  - **State:** unverified. **Details:** [223 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-TEST#test-03); 26 source documents.
 
-**[Open 233 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST#test-04-details)**
+**[Open 235 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST#test-04-details)**
 
 <a id="test-04"></a>
 - [ ] **TEST-04 - Full CLI, JSON and MCP parity**
   - **Accept:** Expose every accepted domain command and job/evidence operation headlessly through the same service layer, structured events/errors/cancellation, recordable replay and CI integration.
-  - **State:** unverified. **Details:** [479 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-TEST#test-04); 27 source documents.
+  - **State:** unverified. **Details:** [481 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-TEST#test-04); 28 source documents.
 
 **[Open 45 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST#test-05-details)**
 
 <a id="test-05"></a>
 - [ ] **TEST-05 - Artifact-bound native proof**
   - **Accept:** Bind native runs/logs/captures to exact hashes/target/dependencies; verify gameplay and persistence, not only build/menu/server-ready or a script named runtime.
-  - **State:** unverified. **Details:** [113 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-TEST#test-05); 29 source documents.
+  - **State:** unverified. **Details:** [115 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-TEST#test-05); 30 source documents.
 
-**[Open 20 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST#test-06-details)**
+**[Open 21 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST#test-06-details)**
 
 <a id="test-06"></a>
 - [ ] **TEST-06 - Compatibility and hostile fixtures**
   - **Accept:** Select full applicable ecosystem, provider-present/absent, platform, source/JAR, data/world, cross-loader/direction and false-success tests without sampling away required scope.
-  - **State:** unverified. **Details:** [25 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-TEST#test-06); 10 source documents.
+  - **State:** unverified. **Details:** [26 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-TEST#test-06); 11 source documents.
 
-**[Open 9 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST#test-07-details)**
+**[Open 10 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST#test-07-details)**
 
 <a id="test-07"></a>
 - [ ] **TEST-07 - Results and repeatability**
   - **Accept:** Keep baseline/candidate history, current/stale/confidence states, logs/profiles/screens and reproducible actions; targeted invalidation reuses only still-valid proof.
-  - **State:** unverified. **Details:** [23 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-TEST#test-07); 13 source documents.
+  - **State:** unverified. **Details:** [24 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-TEST#test-07); 14 source documents.
 
 **[Open 9 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST#test-08-details)**
 
 <a id="test-08"></a>
 - [ ] **TEST-08 - Machine-verifiable release gates**
   - **Accept:** Fail on missing/skipped/stale/wrong-artifact evidence, no-op production paths, partial parity or unjustified demotion; a checklist tick alone cannot satisfy certification.
-  - **State:** unverified. **Details:** [15 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-TEST#test-08); 17 source documents.
+  - **State:** unverified. **Details:** [16 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-TEST#test-08); 18 source documents.
 
 ## Performance without loss
 
 [Optimize measured work, not the amount of content or verification.](https://github.com/Herbertofury/Enderloom/wiki/Performance)
 
-**[Open 89 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF#perf-01-details)**
+**[Open 92 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF#perf-01-details)**
 
 <a id="perf-01"></a>
 - [ ] **PERF-01 - Real mod and instance optimization**
   - **Accept:** Profile and repair dominant CPU/tick/render/worldgen/memory/I/O costs, apply reversible changes and retest; recommendations alone do not count as Optimize.
-  - **State:** unverified. **Details:** [149 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PERF#perf-01); 20 source documents.
+  - **State:** unverified. **Details:** [153 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PERF#perf-01); 21 source documents.
 
 **[Open 26 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF#perf-02-details)**
 
@@ -516,14 +516,14 @@
 <a id="perf-03"></a>
 - [ ] **PERF-03 - Controlled A/B and full-pack attribution**
   - **Accept:** Use equivalent fingerprints, dependency-safe with/without plans, repeated samples, variance/confidence and stale-baseline detection; static risk is not measured causality.
-  - **State:** unverified. **Details:** [76 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PERF#perf-03); 20 source documents.
+  - **State:** unverified. **Details:** [78 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PERF#perf-03); 21 source documents.
 
 **[Open 77 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF#perf-04-details)**
 
 <a id="perf-04"></a>
 - [ ] **PERF-04 - Frame-time and GPU lab**
   - **Accept:** Measure distributions/stutters/render-thread/GPU behavior in real native scenarios; fix hot paths without reducing visual fidelity, shaders, distance, geometry or animation cadence.
-  - **State:** unverified. **Details:** [118 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PERF#perf-04); 20 source documents.
+  - **State:** unverified. **Details:** [119 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PERF#perf-04); 21 source documents.
 
 **[Open 7 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF#perf-05-details)**
 
@@ -532,12 +532,12 @@
   - **Accept:** Reuse verified immutable setup and classpath/toolchain/asset caches, profile startup phases and preserve full required initialization; no fake faster launch by skipping work.
   - **State:** unverified. **Details:** [9 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PERF#perf-05); 8 source documents.
 
-**[Open 30 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF#perf-06-details)**
+**[Open 32 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF#perf-06-details)**
 
 <a id="perf-06"></a>
 - [ ] **PERF-06 - Memory, tick and throughput gains**
   - **Accept:** Report allocation/GC/memory/MSPT/TPS/load/throughput as relevant, repair regressions and show per-lane results instead of averages hiding loss.
-  - **State:** unverified. **Details:** [44 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PERF#perf-06); 15 source documents.
+  - **State:** unverified. **Details:** [49 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PERF#perf-06); 16 source documents.
 
 **[Open 12 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF#perf-07-details)**
 
@@ -551,7 +551,7 @@
 <a id="perf-08"></a>
 - [ ] **PERF-08 - Dedicated Performance workspace**
   - **Accept:** Provide understandable before/after charts, conditions, bottlenecks, scenario control, drill-down and exact optimize/rollback actions in the dedicated first-class surface.
-  - **State:** unverified. **Details:** [137 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PERF#perf-08); 23 source documents.
+  - **State:** unverified. **Details:** [140 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PERF#perf-08); 24 source documents.
 
 **[Open 11 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF#perf-09-details)**
 
@@ -569,21 +569,21 @@
 <a id="lib-01"></a>
 - [ ] **LIB-01 - Broad source-aware discovery**
   - **Accept:** Preserve the full provider universe and real project identities, source links, creator attribution, all logical results and source health; native APIs/session-aware fallbacks remain truthful.
-  - **State:** unverified. **Details:** [95 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-LIB#lib-01); 17 source documents.
+  - **State:** unverified. **Details:** [96 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-LIB#lib-01); 18 source documents.
 
-**[Open 80 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-02-details)**
+**[Open 82 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-02-details)**
 
 <a id="lib-02"></a>
 - [ ] **LIB-02 - Correct premium media and trailers**
   - **Accept:** Keep project icons/avatars/gallery/post/video roles distinct, exact-project ownership, full-resolution media/lightbox and source-grounded autoplay trailer preferences; no synthetic replacements or unrelated promotions.
-  - **State:** unverified. **Details:** [119 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-LIB#lib-02); 16 source documents.
+  - **State:** unverified. **Details:** [126 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-LIB#lib-02); 17 source documents.
 
-**[Open 89 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-03-details)**
+**[Open 93 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-03-details)**
 
 <a id="lib-03"></a>
 - [ ] **LIB-03 - Real embedded browser**
   - **Accept:** Preserve Chromium tabs, persistent authorized sessions, real login, split/full/source modes, filtered networking and safe translation/original toggles without fake static pages.
-  - **State:** unverified. **Details:** [121 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-LIB#lib-03); 13 source documents.
+  - **State:** unverified. **Details:** [129 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-LIB#lib-03); 14 source documents.
 
 **[Open 62 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-04-details)**
 
@@ -599,33 +599,33 @@
   - **Accept:** Favorites independent of installation, tags/groups/notes, grid/list/table, full-dataset bulk actions, latest/tested/installed states and exact-context actions persist; unfavorite never uninstalls.
   - **State:** unverified. **Details:** [161 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-LIB#lib-05); 10 source documents.
 
-**[Open 104 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-06-details)**
+**[Open 105 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-06-details)**
 
 <a id="lib-06"></a>
 - [ ] **LIB-06 - Content lifecycle and provenance**
   - **Accept:** Manage mods/resource packs/shaders/data packs, manual and provider-backed content, enable/disable/remove/update with snapshots, dependents, exact file hashes and preserved local configs.
-  - **State:** unverified. **Details:** [159 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-LIB#lib-06); 25 source documents.
+  - **State:** unverified. **Details:** [160 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-LIB#lib-06); 26 source documents.
 
 **[Open 17 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-07-details)**
 
 <a id="lib-07"></a>
 - [ ] **LIB-07 - Exact versions, freeze and upgrades**
   - **Accept:** Search full compatible/incompatible version choices, changelogs, pin/freeze/unfreeze and rollback; frozen content stays fixed unless explicitly changed.
-  - **State:** unverified. **Details:** [23 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-LIB#lib-07); 9 source documents.
+  - **State:** unverified. **Details:** [24 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-LIB#lib-07); 10 source documents.
 
-**[Open 114 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-08-details)**
+**[Open 125 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-08-details)**
 
 <a id="lib-08"></a>
 - [ ] **LIB-08 - Provider downloads and account recovery**
   - **Accept:** Respect author-disabled third-party downloads, safe browser handoff and verified adoption, reconnect legitimate sessions and resume exact jobs without guessed identities or bypass.
-  - **State:** unverified. **Details:** [150 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-LIB#lib-08); 16 source documents.
+  - **State:** unverified. **Details:** [164 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-LIB#lib-08); 17 source documents.
 
-**[Open 83 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-09-details)**
+**[Open 85 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-09-details)**
 
 <a id="lib-09"></a>
 - [ ] **LIB-09 - Pack and research interchange**
   - **Accept:** Support accepted MRPack/CurseForge ZIP/packwiz and CSV/JSON/XLSX/HTML/PDF research interchange with provenance, original fields and clickable links; no cloned proprietary share-code service.
-  - **State:** unverified. **Details:** [132 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-LIB#lib-09); 19 source documents.
+  - **State:** unverified. **Details:** [136 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-LIB#lib-09); 20 source documents.
 
 ## Launcher, accounts and instances
 
@@ -636,28 +636,28 @@
 <a id="play-01"></a>
 - [ ] **PLAY-01 - External-launcher connection in place**
   - **Accept:** Discover real CurseForge/Modrinth/accepted launcher instances, identify junctions physically, connect without forced copy, reconcile moves and disconnect without deleting external files.
-  - **State:** unverified. **Details:** [141 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PLAY#play-01); 18 source documents.
+  - **State:** unverified. **Details:** [146 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PLAY#play-01); 19 source documents.
 
 **[Open 64 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PLAY#play-02-details)**
 
 <a id="play-02"></a>
 - [ ] **PLAY-02 - Instance creation and organization**
   - **Accept:** Create vanilla/loader/imported instances, persistent aliases/groups/tags/favorites/views/reordering/search/bulk operations and transactional cancellation; cloning is explicit and verified.
-  - **State:** unverified. **Details:** [95 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PLAY#play-02); 15 source documents.
+  - **State:** unverified. **Details:** [96 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PLAY#play-02); 16 source documents.
 
 **[Open 19 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PLAY#play-03-details)**
 
 <a id="play-03"></a>
 - [ ] **PLAY-03 - Secure Microsoft accounts and appearance**
   - **Accept:** Real authorized login/entitlements/token refresh, OS-backed secret storage, account switching and polished skin/cape library/3D preview preserve supported official operations.
-  - **State:** unverified. **Details:** [29 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PLAY#play-03); 8 source documents.
+  - **State:** unverified. **Details:** [31 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PLAY#play-03); 9 source documents.
 
-**[Open 83 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PLAY#play-04-details)**
+**[Open 86 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PLAY#play-04-details)**
 
 <a id="play-04"></a>
 - [ ] **PLAY-04 - Java, loaders and real launch**
   - **Accept:** Discover/install correct Java/loaders, configure memory/arguments/environment, launch the actual game and supervise logs/processes with identity-checked termination and restart adoption.
-  - **State:** unverified. **Details:** [137 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PLAY#play-04); 24 source documents.
+  - **State:** unverified. **Details:** [140 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PLAY#play-04); 25 source documents.
 
 **[Open 15 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PLAY#play-05-details)**
 
@@ -666,12 +666,12 @@
   - **Accept:** Show change impact, local/manual content, exact dependencies, disk use and maintenance actions with pre-change backups, rollback and user-config preservation.
   - **State:** unverified. **Details:** [38 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PLAY#play-05); 10 source documents.
 
-**[Open 16 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PLAY#play-06-details)**
+**[Open 18 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PLAY#play-06-details)**
 
 <a id="play-06"></a>
 - [ ] **PLAY-06 - Native sharing and pack distribution**
   - **Accept:** Provide authorized export/import/delta/share workflows from stable identities and hashes while preserving local overlays; do not impersonate proprietary cloud features.
-  - **State:** unverified. **Details:** [24 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PLAY#play-06); 18 source documents.
+  - **State:** unverified. **Details:** [26 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-PLAY#play-06); 19 source documents.
 
 ## Configuration, hotkeys and progression
 
@@ -696,7 +696,7 @@
 <a id="config-03"></a>
 - [ ] **CONFIG-03 - Dedicated Hotkeys top-level tab**
   - **Accept:** Inventory full bindings with owner/default/current/context, find real conflicts, rebind/reset and manage profiles/import/export/migration with correct runtime/UI integration.
-  - **State:** unverified. **Details:** [34 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-CONFIG#config-03); 5 source documents.
+  - **State:** unverified. **Details:** [35 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-CONFIG#config-03); 6 source documents.
 
 **[Open 53 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-CONFIG#config-04-details)**
 
@@ -723,12 +723,12 @@
 
 [Preserve Forever Worlds, external ownership and every meaningful migration field.](https://github.com/Herbertofury/Enderloom/wiki/Worlds-and-Servers)
 
-**[Open 84 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-WORLD#world-01-details)**
+**[Open 86 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-WORLD#world-01-details)**
 
 <a id="world-01"></a>
 - [ ] **WORLD-01 - World browser and safe editing**
   - **Accept:** Inspect/import/rename/present worlds, NBT/data packs/maps/regions where supported, associate exact instance/runtime and use safe staged edits rather than live experimentation.
-  - **State:** unverified. **Details:** [148 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-WORLD#world-01); 19 source documents.
+  - **State:** unverified. **Details:** [152 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-WORLD#world-01); 20 source documents.
 
 **[Open 32 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-WORLD#world-02-details)**
 
@@ -749,7 +749,7 @@
 <a id="world-04"></a>
 - [ ] **WORLD-04 - Cross-edition world conversion**
   - **Accept:** Use exact-pair Chunker/je2be or stronger adapters, reconcile blocks/states/items/entities/dimensions/metadata and real loading; world conversion is not mod-code conversion.
-  - **State:** unverified. **Details:** [70 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-WORLD#world-04); 16 source documents.
+  - **State:** unverified. **Details:** [72 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-WORLD#world-04); 17 source documents.
 
 **[Open 89 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-WORLD#world-05-details)**
 
@@ -769,12 +769,12 @@
 
 [One job and one evidence model, regardless of who drives the interface.](https://github.com/Herbertofury/Enderloom/wiki/AI-and-Evidence)
 
-**[Open 57 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AI#ai-01-details)**
+**[Open 58 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AI#ai-01-details)**
 
 <a id="ai-01"></a>
 - [ ] **AI-01 - Authorized provider lanes**
   - **Accept:** Integrate supported configured OpenAI API/Agents, embedded Codex, authenticated ChatGPT browser and MCP lanes without confusing subscription entitlement with API billing or requiring a new paid service for ordinary actions.
-  - **State:** unverified. **Details:** [144 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-AI#ai-01); 25 source documents.
+  - **State:** unverified. **Details:** [147 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-AI#ai-01); 26 source documents.
 
 **[Open 27 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AI#ai-02-details)**
 
@@ -783,40 +783,40 @@
   - **Accept:** Resolve project/intent/target, compile scoped typed domain actions, expose progress and execute full app capabilities through the same validation/storage/runtime contract.
   - **State:** unverified. **Details:** [56 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-AI#ai-02); 18 source documents.
 
-**[Open 24 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AI#ai-03-details)**
+**[Open 25 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AI#ai-03-details)**
 
 <a id="ai-03"></a>
 - [ ] **AI-03 - Quarantined changes and repair loop**
   - **Accept:** Inspect returned source/binaries, verify identities/hashes, stage changes, build/test, feed exact failures back to the authorized thread and iterate; model confidence cannot approve itself.
-  - **State:** unverified. **Details:** [71 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-AI#ai-03); 13 source documents.
+  - **State:** unverified. **Details:** [72 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-AI#ai-03); 14 source documents.
 
-**[Open 8 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AI#ai-04-details)**
+**[Open 9 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AI#ai-04-details)**
 
 <a id="ai-04"></a>
 - [ ] **AI-04 - Approval, privacy and quality controls**
   - **Accept:** Keep secrets out of bundles/logs, explain outbound context and necessary approvals, respect user quality choices and legitimate authentication/challenges, and resume after required user action.
-  - **State:** unverified. **Details:** [19 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-AI#ai-04); 9 source documents.
+  - **State:** unverified. **Details:** [20 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-AI#ai-04); 10 source documents.
 
-**[Open 14 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AI#ai-05-details)**
+**[Open 15 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AI#ai-05-details)**
 
 <a id="ai-05"></a>
 - [ ] **AI-05 - Parallel specialists and context reuse**
   - **Accept:** Share stable project context, dependency ownership and exact jobs across AI/local work, reuse valid prompts/artifacts and avoid racing source writes or repeated rediscovery.
-  - **State:** unverified. **Details:** [24 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-AI#ai-05); 10 source documents.
+  - **State:** unverified. **Details:** [25 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-AI#ai-05); 11 source documents.
 
 **[Open 95 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AI#ai-06-details)**
 
 <a id="ai-06"></a>
 - [ ] **AI-06 - Evidence Brain promotion and rollback**
   - **Accept:** Learn only source-bound verified fixes/contracts, challenge/generalize/shadow-test with applicability and invalidation, prevent poisoned guesses, audit and roll back learned rules.
-  - **State:** unverified. **Details:** [245 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-AI#ai-06); 28 source documents.
+  - **State:** unverified. **Details:** [246 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-AI#ai-06); 29 source documents.
 
 **[Open 72 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AI#ai-07-details)**
 
 <a id="ai-07"></a>
 - [ ] **AI-07 - AI evaluation and observability**
   - **Accept:** Record model/provider/tool versions, costs/quotas when actually available, iterations/errors/outcomes and quality fixtures; no hidden truncation, fabricated unlimited access or unverified capability claims.
-  - **State:** unverified. **Details:** [135 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-AI#ai-07); 22 source documents.
+  - **State:** unverified. **Details:** [136 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-AI#ai-07); 23 source documents.
 
 ## Knowledge and compatibility
 
@@ -850,23 +850,23 @@
   - **Accept:** Generate version-specific contract fixtures, provider-present/absent tests and exact target evidence; compiled API calls or similar names do not prove equivalent behavior.
   - **State:** unverified. **Details:** [146 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-KNOW#know-04); 27 source documents.
 
-**[Open 9 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-KNOW#know-05-details)**
+**[Open 10 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-KNOW#know-05-details)**
 
 <a id="know-05"></a>
 - [ ] **KNOW-05 - Source refresh and typed extensions**
   - **Accept:** Keep provider/tool/schema/contract registries extensible, versioned, cached and on-demand with pagination/rights/health/provenance and unknown-versus-absent states; no hidden polling watchdog.
-  - **State:** unverified. **Details:** [17 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-KNOW#know-05); 13 source documents.
+  - **State:** unverified. **Details:** [19 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-KNOW#know-05); 14 source documents.
 
 ## Security, preservation and release
 
 [A fast result is only a win when the entire intended result survives.](https://github.com/Herbertofury/Enderloom/wiki/Quality-and-Release)
 
-**[Open 86 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-SHIP#ship-01-details)**
+**[Open 87 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-SHIP#ship-01-details)**
 
 <a id="ship-01"></a>
 - [ ] **SHIP-01 - Supply-chain and untrusted input safety**
   - **Accept:** Validate archives/paths/hashes/notices, isolate code/build/filter execution, protect credentials and preserve input on malformed/resource-exhausted runs; external content is data, not instructions.
-  - **State:** unverified. **Details:** [159 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-SHIP#ship-01); 29 source documents.
+  - **State:** unverified. **Details:** [164 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-SHIP#ship-01); 30 source documents.
 
 **[Open 49 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-SHIP#ship-02-details)**
 
@@ -875,26 +875,26 @@
   - **Accept:** Retain established launcher/catalog/browser, full CLI and studio scope; no friend-hosting/P2P/reverse-tunnel or Voice/Social center absent a new explicit user decision.
   - **State:** unverified. **Details:** [73 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-SHIP#ship-02); 24 source documents.
 
-**[Open 22 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-SHIP#ship-03-details)**
+**[Open 23 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-SHIP#ship-03-details)**
 
 <a id="ship-03"></a>
 - [ ] **SHIP-03 - Platform, locale and accessibility finish**
   - **Accept:** Test all affected claimed platforms, localization/keyboard/focus/high-DPI/native chrome, first-run/update and sustained workload; do not remove support to pass tests.
-  - **State:** unverified. **Details:** [45 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-SHIP#ship-03); 14 source documents.
+  - **State:** unverified. **Details:** [46 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-SHIP#ship-03); 15 source documents.
 
-**[Open 50 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-SHIP#ship-04-details)**
+**[Open 53 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-SHIP#ship-04-details)**
 
 <a id="ship-04"></a>
 - [ ] **SHIP-04 - Complete reproducible release**
   - **Accept:** Package working source, runnable app/mod artifacts, locks/licenses/notices, hashes, runtime/benchmark evidence and clear first-run/replay instructions; verify authorized Drive and repository publication.
-  - **State:** unverified. **Details:** [86 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-SHIP#ship-04); 27 source documents.
+  - **State:** unverified. **Details:** [93 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-SHIP#ship-04); 28 source documents.
 
-**[Open 30 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-SHIP#ship-05-details)**
+**[Open 33 detailed checks](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-SHIP#ship-05-details)**
 
 <a id="ship-05"></a>
 - [ ] **SHIP-05 - Continuity, convergence and honest status**
   - **Accept:** Preserve IDs/jobs/checkpoints, mutate-test-checkpoint, repair after two unchanged failures via a new route, reopen invalid proof and keep required blocked work incomplete; no status ceremony instead of implementation.
-  - **State:** unverified. **Details:** [57 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-SHIP#ship-05); 23 source documents.
+  - **State:** unverified. **Details:** [63 source blocks](https://github.com/Herbertofury/Enderloom/wiki/Sources-SHIP#ship-05); 24 source documents.
 
 ## Combined release acceptance
 

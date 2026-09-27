@@ -30,8 +30,8 @@
 
 Every source task and binding clause has its own tracked entry, rather than disappearing into the heading above.
 
-- [SHIP-01 - Supply-chain and untrusted input safety](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-SHIP#ship-01-details): 86 source details.
+- [SHIP-01 - Supply-chain and untrusted input safety](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-SHIP#ship-01-details): 87 source details.
 - [SHIP-02 - Preserved product boundaries](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-SHIP#ship-02-details): 49 source details.
-- [SHIP-03 - Platform, locale and accessibility finish](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-SHIP#ship-03-details): 22 source details.
-- [SHIP-04 - Complete reproducible release](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-SHIP#ship-04-details): 50 source details.
-- [SHIP-05 - Continuity, convergence and honest status](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-SHIP#ship-05-details): 30 source details.
+- [SHIP-03 - Platform, locale and accessibility finish](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-SHIP#ship-03-details): 23 source details.
+- [SHIP-04 - Complete reproducible release](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-SHIP#ship-04-details): 53 source details.
+- [SHIP-05 - Continuity, convergence and honest status](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-SHIP#ship-05-details): 33 source details.
