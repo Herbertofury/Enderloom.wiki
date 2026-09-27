@@ -64,12 +64,12 @@ The selected mod/instance and Enderloom's own conversion pipeline are separate o
 
 Every source task and binding clause has its own tracked entry, rather than disappearing into the heading above.
 
-- [PERF-01 - Real mod and instance optimization](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF#perf-01-details): 89 source details.
+- [PERF-01 - Real mod and instance optimization](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF#perf-01-details): 92 source details.
 - [PERF-02 - Minimal measurement and rich attribution](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF#perf-02-details): 26 source details.
-- [PERF-03 - Controlled A/B and full-pack attribution](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF#perf-03-details): 37 source details.
-- [PERF-04 - Frame-time and GPU lab](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF#perf-04-details): 77 source details.
-- [PERF-05 - Boot and fast-launch engine](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF#perf-05-details): 7 source details.
+- [PERF-03 - Controlled A/B and full-pack attribution](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF#perf-03-details): 40 source details.
+- [PERF-04 - Frame-time and GPU lab](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF#perf-04-details): 78 source details.
+- [PERF-05 - Boot and fast-launch engine](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF#perf-05-details): 10 source details.
 - [PERF-06 - Memory, tick and throughput gains](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF#perf-06-details): 30 source details.
 - [PERF-07 - Fast conversion and responsive studio](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF#perf-07-details): 12 source details.
 - [PERF-08 - Dedicated Performance workspace](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF#perf-08-details): 78 source details.
-- [PERF-09 - Dual quality and speed acceptance](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF#perf-09-details): 11 source details.
+- [PERF-09 - Dual quality and speed acceptance](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF#perf-09-details): 12 source details.

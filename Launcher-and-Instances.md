@@ -35,8 +35,8 @@
 Every source task and binding clause has its own tracked entry, rather than disappearing into the heading above.
 
 - [PLAY-01 - External-launcher connection in place](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PLAY#play-01-details): 57 source details.
-- [PLAY-02 - Instance creation and organization](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PLAY#play-02-details): 64 source details.
+- [PLAY-02 - Instance creation and organization](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PLAY#play-02-details): 65 source details.
 - [PLAY-03 - Secure Microsoft accounts and appearance](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PLAY#play-03-details): 19 source details.
-- [PLAY-04 - Java, loaders and real launch](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PLAY#play-04-details): 83 source details.
-- [PLAY-05 - Instance update and maintenance](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PLAY#play-05-details): 15 source details.
+- [PLAY-04 - Java, loaders and real launch](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PLAY#play-04-details): 84 source details.
+- [PLAY-05 - Instance update and maintenance](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PLAY#play-05-details): 16 source details.
 - [PLAY-06 - Native sharing and pack distribution](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PLAY#play-06-details): 16 source details.
