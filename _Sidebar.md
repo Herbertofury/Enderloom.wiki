@@ -20,7 +20,10 @@
 - [Knowledge and compatibility](https://github.com/Herbertofury/Enderloom/wiki/Knowledge-and-Compatibility)
 - [Security, preservation and release](https://github.com/Herbertofury/Enderloom/wiki/Quality-and-Release)
 
-[Variant Foundry & High-Fidelity Java Models](https://github.com/Herbertofury/Enderloom/wiki/Variant-Foundry-and-High-Fidelity-Java-Models)
+## Feature guides
+
+- [Variant Foundry Capability Closure](https://github.com/Herbertofury/Enderloom/wiki/Variant-Foundry-Capability-Closure)
+- [Variant Foundry & High-Fidelity Java Models](https://github.com/Herbertofury/Enderloom/wiki/Variant-Foundry-and-High-Fidelity-Java-Models)
 
 [Architecture](https://github.com/Herbertofury/Enderloom/wiki/Architecture) / [Ecosystem](https://github.com/Herbertofury/Enderloom/wiki/Ecosystem)
 
