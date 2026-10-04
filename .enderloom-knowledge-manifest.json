@@ -1,5 +1,6 @@
 {
-  "AI-and-Evidence.md": "711097a453d9d126274930d4fa563ea855c1b37ddb274f04bf0fbdadbdf73331",
+  "_Footer.md": "b48f43365ed95b6a403859db46d22bc65f90564d4a7233626dc6b49f577c0ced",
+  "_Sidebar.md": "d4d93d91c055f1fb0892aef40b31d23181a90cff5a249a380937ff48d70d182b",
   "Acceptance-AI.md": "4f2be85d3813191dd5ed8e178d69a78356dc970d216a282d5df1257f31bc3217",
   "Acceptance-AOA.md": "35c62560a1f401035e22b03f5d3b0923f02734a601e2c2c7e7c9a6eae4456fec",
   "Acceptance-CONFIG.md": "12cd70d9b80a9d9057096ab4a39cb9307089b3cee18c8d04d84468d112b47a85",
@@ -16,6 +17,7 @@
   "Acceptance-UX.md": "6f61248ae5123456f827b3212ac119ee48392e0d0cd1a282b29d157bd8d39459",
   "Acceptance-WORLD.md": "4b407e086759a25b8ad039862e9c1100f32bd7412b71586ba856ac9204f34e49",
   "Advent-of-Ascension.md": "d71e23ba22bd45a425651cb3bcdb7602293a4bc90a664d023586f7a688b66356",
+  "AI-and-Evidence.md": "711097a453d9d126274930d4fa563ea855c1b37ddb274f04bf0fbdadbdf73331",
   "Architecture.md": "4cff3a716bcee0e214e7bdb32fe235f48482eb7fcbd10483ce4170551c3c9527",
   "Browser-and-Translation.md": "ec2758a586534785e6c7a57add1715cbf3fb1db8a730d9a924f3f6d3c474352c",
   "Checklist.md": "0b50eb380949ef511b44f541a71e7685b558e81669ae2cfcbabb286a9e39c144",
@@ -29,6 +31,7 @@
   "Knowledge-and-Compatibility.md": "63aaee2a0827722e9eb14fcd276a0382b7594fa46786ee6f6feb46e2f33660c0",
   "Launcher-and-Instances.md": "4d8c9573a30e54517185f8950f48238e00400cceb9d432f57f29c44bb345d843",
   "Library-and-Discovery.md": "385e842195271cbeb5ab6fe8caa0299bd7a8512f48a04a36882e47d8ad3d84df",
+  "Marketplace-Studio-and-Bedrock-Roadmap.md": "e6adb5fe915545284e97980126a016c1ac10ee932c5a931658669166b73316e7",
   "Media-Integrity.md": "b7425a09d152d8b3e4ecff6e686a5b468074072f913e81c16af1ee909337cfc3",
   "Performance.md": "c293a01d8d5baf885ddc486e4af1a058f9569e8d9b953931121087abc5aff125",
   "Quality-and-Release.md": "32cbfe5ca63510977466cae6e3a87fe15709a15a4101d887ceb9125fadc4f5fc",
@@ -53,10 +56,8 @@
   "Sources-WORLD.md": "c13b9fac31684521140e18d9c1f27c2fd9190cc28930916c3b0c3fe784ff6bd6",
   "Studio.md": "6c54d643a8cb78d5a1a87b721cc371f0a7ef4f4ed96df52611eae9d95a6cae24",
   "Testing-and-Proof.md": "c8900656c2162ed05e93bb6cafd81f52db3ae084856f4530b837a5410deedacd",
-  "Variant-Foundry-Capability-Closure.md": "bd0d13e4a0cfe316986f751818aa22bf0ec485fc8e89e7c22e08e7e437dc0e9b",
   "Variant-Foundry-and-High-Fidelity-Java-Models.md": "ccff75f9bc0bdc29933a3f71bb410f673523c9fcdf7a60ed3e4dae6fcbef7f4f",
+  "Variant-Foundry-Capability-Closure.md": "bd0d13e4a0cfe316986f751818aa22bf0ec485fc8e89e7c22e08e7e437dc0e9b",
   "Working-Agreement.md": "693356200160d398167314bce68e13c944020f91d82ba2ac860841b84e1b132b",
-  "Worlds-and-Servers.md": "370ec2cf99869f5a411dc41c56279b4fbf711bf2b783cce9bae9565c7d335de4",
-  "_Footer.md": "b48f43365ed95b6a403859db46d22bc65f90564d4a7233626dc6b49f577c0ced",
-  "_Sidebar.md": "2239b371d216a8cf57e80d31476d00be91840d7aa5fd63373851636d5a0358f4"
+  "Worlds-and-Servers.md": "370ec2cf99869f5a411dc41c56279b4fbf711bf2b783cce9bae9565c7d335de4"
 }

@@ -22,8 +22,9 @@
 
 ## Feature guides
 
-- [Variant Foundry Capability Closure](https://github.com/Herbertofury/Enderloom/wiki/Variant-Foundry-Capability-Closure)
+- [Marketplace, Studio comparison and Bedrock conversion roadmap](https://github.com/Herbertofury/Enderloom/wiki/Marketplace-Studio-and-Bedrock-Roadmap)
 - [Variant Foundry & High-Fidelity Java Models](https://github.com/Herbertofury/Enderloom/wiki/Variant-Foundry-and-High-Fidelity-Java-Models)
+- [Variant Foundry Capability Closure](https://github.com/Herbertofury/Enderloom/wiki/Variant-Foundry-Capability-Closure)
 
 [Architecture](https://github.com/Herbertofury/Enderloom/wiki/Architecture) / [Ecosystem](https://github.com/Herbertofury/Enderloom/wiki/Ecosystem)
 
