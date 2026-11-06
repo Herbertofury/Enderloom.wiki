@@ -64,4 +64,4 @@ Every source task and binding clause has its own tracked entry, rather than disa
 - [MAKE-08 - Animation, Molang, effects and audio](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-08-details): 19 source details.
 - [MAKE-09 - Reference and concept reconstruction](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-09-details): 49 source details.
 - [MAKE-10 - Compound content and ecosystem integration](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-10-details): 31 source details.
-- [MAKE-11 - Real preview and native comparison](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-11-details): 25 source details.
+- [MAKE-11 - Real preview and native comparison](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE#make-11-details): 26 source details.

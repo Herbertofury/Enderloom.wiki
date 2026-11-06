@@ -189,6 +189,7 @@ Keep MC Mod Porter's separate user grant and attribution. Do not transfer it to 
 - [Hexeption/MCP-Reborn](https://github.com/Hexeption/MCP-Reborn) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#hexeption-mcp-reborn).
 - [hickory-dns/hickory-dns](https://github.com/hickory-dns/hickory-dns) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#hickory-dns-hickory-dns).
 - [HMCL-dev/HMCL](https://github.com/HMCL-dev/HMCL) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#hmcl-dev-hmcl).
+- [horizon-rust/horizon](https://github.com/horizon-rust/horizon) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#horizon-rust-horizon).
 - [ibraheemdev/papaya](https://github.com/ibraheemdev/papaya) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#ibraheemdev-papaya).
 - [in-toto/attestation](https://github.com/in-toto/attestation) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#in-toto-attestation).
 - [INRIA/spoon](https://github.com/INRIA/spoon) - [specific cited locations](https://github.com/Herbertofury/Enderloom/wiki/Reference-Index#inria-spoon).
