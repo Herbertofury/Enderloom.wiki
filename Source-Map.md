@@ -8,10 +8,10 @@
 
 | Measure | Count |
 | :--- | ---: |
-| Located source documents | 57 |
-| Source lines processed | 46,254 |
-| Non-empty source blocks accounted for | 16,068 |
-| Distinct contextual/exact source blocks | 13,151 |
+| Located source documents | 58 |
+| Source lines processed | 46,273 |
+| Non-empty source blocks accounted for | 16,076 |
+| Distinct contextual/exact source blocks | 13,159 |
 | Exact repeated occurrences sharing an identity | 2,917 |
 | Original checked occurrences retained as source claims | 235 |
 | Original unchecked occurrences | 5,649 |
@@ -442,14 +442,14 @@ Bytes: 30,663. Historical checked occurrences: 0.
 
 <a id="s-2a4d588670"></a>
 <details>
-<summary><strong>LAUNCHER_PARITY_MATRIX.md</strong> - 64 lines</summary>
+<summary><strong>LAUNCHER_PARITY_MATRIX.md</strong> - 68 lines</summary>
 
 [Open full source](https://github.com/Herbertofury/Enderloom/blob/main/docs/LAUNCHER_PARITY_MATRIX.md) | specification
 
-SHA-256: `2cc341d18746e6145141fd323c83e2664c8e78015540b447963fce99844432dd`  
-Bytes: 11,869. Historical checked occurrences: 0.
+SHA-256: `38737cf48d2fdefabc44cb20c48f60504d8d08e60ee74da758d742fc91ce4d10`  
+Bytes: 12,994. Historical checked occurrences: 0.
 
-**Outcome owners:** [**KNOW-02**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#know-02), [**LIB-03**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#lib-03), [**LIB-09**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#lib-09), [**MAKE-11**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#make-11), [**PLAY-01**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#play-01), [**PLAY-04**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#play-04), [**SHIP-04**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#ship-04)
+**Outcome owners:** [**KNOW-02**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#know-02), [**KNOW-04**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#know-04), [**LIB-03**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#lib-03), [**LIB-09**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#lib-09), [**MAKE-11**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#make-11), [**PLAY-01**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#play-01), [**PLAY-04**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#play-04), [**PORT-09**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#port-09), [**SHIP-04**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#ship-04)
 
 </details>
 
@@ -736,6 +736,19 @@ SHA-256: `68b3d01f8e4ed5b84fee2f208511daca8b51eb4dd33293155e9902e0645beb0a`
 Bytes: 9,354. Historical checked occurrences: 0.
 
 **Outcome owners:** [**MAKE-06**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#make-06)
+
+</details>
+
+<a id="s-3e931ba161"></a>
+<details>
+<summary><strong>Horizon-Rust-Compatibility.md</strong> - 15 lines</summary>
+
+[Open full source](https://github.com/Herbertofury/Enderloom/blob/main/docs/wiki/Horizon-Rust-Compatibility.md) | specification
+
+SHA-256: `36fe809059582987c8d61381249b33896a3bbede098d50b50c5895569276cd0a`  
+Bytes: 2,195. Historical checked occurrences: 0.
+
+**Outcome owners:** [**KNOW-04**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#know-04), [**PLAY-04**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#play-04), [**PORT-09**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#port-09)
 
 </details>
 
