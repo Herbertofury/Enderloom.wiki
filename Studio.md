@@ -82,7 +82,7 @@ Every source task and binding clause has its own tracked entry, rather than disa
 - [UX-04 - Discoverable contextual actions](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-UX#ux-04-details): 9 source details.
 - [UX-05 - Honest progress and live findings](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-UX#ux-05-details): 65 source details.
 - [UX-06 - Reliable editing and recovery](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-UX#ux-06-details): 14 source details.
-- [UX-07 - Large-data and bulk usability](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-UX#ux-07-details): 73 source details.
+- [UX-07 - Large-data and bulk usability](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-UX#ux-07-details): 74 source details.
 - [UX-08 - Accessible responsive native UI](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-UX#ux-08-details): 82 source details.
 - [UX-09 - First-launch and update experience](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-UX#ux-09-details): 61 source details.
 - [UX-10 - Real-user journey acceptance](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-UX#ux-10-details): 26 source details.

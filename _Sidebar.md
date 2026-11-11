@@ -23,6 +23,7 @@
 ## Feature guides
 
 - [Horizon Rust Compatibility](https://github.com/Herbertofury/Enderloom/wiki/Horizon-Rust-Compatibility)
+- [Marketplace, Studio comparison and Bedrock conversion roadmap](https://github.com/Herbertofury/Enderloom/wiki/Marketplace-Studio-and-Bedrock-Roadmap)
 - [Variant Foundry Capability Closure](https://github.com/Herbertofury/Enderloom/wiki/Variant-Foundry-Capability-Closure)
 - [Variant Foundry & High-Fidelity Java Models](https://github.com/Herbertofury/Enderloom/wiki/Variant-Foundry-and-High-Fidelity-Java-Models)
 
