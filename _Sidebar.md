@@ -24,6 +24,7 @@
 
 - [Horizon Rust Compatibility](https://github.com/Herbertofury/Enderloom/wiki/Horizon-Rust-Compatibility)
 - [Marketplace, Studio comparison and Bedrock conversion roadmap](https://github.com/Herbertofury/Enderloom/wiki/Marketplace-Studio-and-Bedrock-Roadmap)
+- [Universal Minecraft A/B Studio](https://github.com/Herbertofury/Enderloom/wiki/Universal-Minecraft-AB-Studio)
 - [Variant Foundry Capability Closure](https://github.com/Herbertofury/Enderloom/wiki/Variant-Foundry-Capability-Closure)
 - [Variant Foundry & High-Fidelity Java Models](https://github.com/Herbertofury/Enderloom/wiki/Variant-Foundry-and-High-Fidelity-Java-Models)
 

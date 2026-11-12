@@ -90,7 +90,6 @@ Real persistent tabs and sessions, user-performed login, source/full/split layou
 - [D-c3cc122b07b914152fc6](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#d-c3cc122b07b914152fc6) - Ad filtering.
 - [D-d2fd41c40532127f8453](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#d-d2fd41c40532127f8453) - Use downloaded file as candidate action.
 - [D-c023a090490cd5da13f1](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#d-c023a090490cd5da13f1) - Task-aware tabs: repair/port/conversion/research jobs remember their browser context.
-- [D-1ab8b39ddd365db0fe8e](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#d-1ab8b39ddd365db0fe8e) - Open Marketplace PDPs directly inside Enderloom Browser.
 - [D-b8b04e36a1dc75f79106](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#d-b8b04e36a1dc75f79106) - Default browser-chat lane uses Enderloom’s integrated persistent authenticated browser; no separate API key is required for this lane.
 - [D-ab1c1d45a7b7a5ce9789](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#d-ab1c1d45a7b7a5ce9789) - Submit inside Enderloom Browser.
 - [D-49fad7895cdb29e2b257](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#d-49fad7895cdb29e2b257) - Post-install smoke the real connected instance.

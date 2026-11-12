@@ -42,18 +42,23 @@
 
 [**LIB-09**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#lib-09) - Support accepted MRPack/CurseForge ZIP/packwiz and CSV/JSON/XLSX/HTML/PDF research interchange with provenance, original fields and clickable links; no cloned proprietary share-code service.
 
+### Complete Bedrock Marketplace and authorized PackDL/McTools
+
+[**LIB-10**](https://github.com/Herbertofury/Enderloom/wiki/Checklist#lib-10) - Full in-app Marketplace browsing beside existing providers, exact normal Bedrock purchase/download handoff, authorized PackDL/McTools shared-job adapters, pinned licenses/versions, manual upstream refresh and tested explicit update adoption/rollback. Acceptance: AB-T013–AB-T016. Complete contract: docs/ENDERLOOM_UNIVERSAL_MINECRAFT_AB_STUDIO.md.
+
 **[Every linked source clause](https://github.com/Herbertofury/Enderloom/wiki/Sources-LIB)** / **[Source manifest](https://github.com/Herbertofury/Enderloom/wiki/Source-Map)**
 
 ## Detailed acceptance from your specifications
 
 Every source task and binding clause has its own tracked entry, rather than disappearing into the heading above.
 
-- [LIB-01 - Broad source-aware discovery](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-01-details): 96 source details.
-- [LIB-02 - Correct premium media and trailers](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-02-details): 87 source details.
-- [LIB-03 - Real embedded browser](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-03-details): 91 source details.
+- [LIB-01 - Broad source-aware discovery](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-01-details): 91 source details.
+- [LIB-02 - Correct premium media and trailers](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-02-details): 81 source details.
+- [LIB-03 - Real embedded browser](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-03-details): 90 source details.
 - [LIB-04 - Catalog-to-instance bridge](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-04-details): 62 source details.
 - [LIB-05 - Dedicated Favorites workspace](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-05-details): 140 source details.
-- [LIB-06 - Content lifecycle and provenance](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-06-details): 111 source details.
+- [LIB-06 - Content lifecycle and provenance](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-06-details): 109 source details.
 - [LIB-07 - Exact versions, freeze and upgrades](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-07-details): 19 source details.
-- [LIB-08 - Provider downloads and account recovery](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-08-details): 126 source details.
-- [LIB-09 - Pack and research interchange](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-09-details): 87 source details.
+- [LIB-08 - Provider downloads and account recovery](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-08-details): 122 source details.
+- [LIB-09 - Pack and research interchange](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-09-details): 85 source details.
+- [LIB-10 - Complete Bedrock Marketplace and authorized PackDL/McTools](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-10-details): 26 source details.
