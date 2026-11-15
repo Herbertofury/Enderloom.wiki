@@ -22,6 +22,7 @@
 
 ## Feature guides
 
+- [Competing apps, foundations and shared capabilities](https://github.com/Herbertofury/Enderloom/wiki/Competing-Apps)
 - [Horizon Rust Compatibility](https://github.com/Herbertofury/Enderloom/wiki/Horizon-Rust-Compatibility)
 - [Marketplace, Studio comparison and Bedrock conversion roadmap](https://github.com/Herbertofury/Enderloom/wiki/Marketplace-Studio-and-Bedrock-Roadmap)
 - [Universal Minecraft A/B Studio](https://github.com/Herbertofury/Enderloom/wiki/Universal-Minecraft-AB-Studio)
