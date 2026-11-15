@@ -4,7 +4,7 @@
 
 > The actual tasks and binding clauses from the specifications, not just an index of headings.
 
-**5,912 source-task occurrences**, **6,924 unique detail records**, **23 individually named provider families**. Exact duplicate occurrences share a record; short clauses retain context. No fuzzy merging removes qualifiers.
+**5,912 source-task occurrences**, **6,927 unique detail records**, **23 individually named provider families**. Exact duplicate occurrences share a record; short clauses retain context. No fuzzy merging removes qualifiers.
 
 | Workstream | Detailed requirements |
 | :--- | ---: |
@@ -16,12 +16,12 @@
 | [Repair and forensics](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-FIX) | 272 |
 | [Native testing and control plane](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST) | 997 |
 | [Performance without loss](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF) | 384 |
-| [Discovery, favorites and content](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB) | 825 |
-| [Launcher, accounts and instances](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PLAY) | 263 |
+| [Discovery, favorites and content](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB) | 826 |
+| [Launcher, accounts and instances](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PLAY) | 264 |
 | [Configuration, hotkeys and progression](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-CONFIG) | 131 |
 | [Worlds, servers and migration](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-WORLD) | 382 |
 | [AI operator and evidence brain](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AI) | 323 |
-| [Knowledge and compatibility](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-KNOW) | 154 |
+| [Knowledge and compatibility](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-KNOW) | 155 |
 | [Security, preservation and release](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-SHIP) | 254 |
 
 ## Source accounting is not semantic certification
