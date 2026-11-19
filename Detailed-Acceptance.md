@@ -4,15 +4,15 @@
 
 > The actual tasks and binding clauses from the specifications, not just an index of headings.
 
-**5,912 source-task occurrences**, **6,929 unique detail records**, **23 individually named provider families**. Exact duplicate occurrences share a record; short clauses retain context. No fuzzy merging removes qualifiers.
+**5,917 source-task occurrences**, **6,935 unique detail records**, **23 individually named provider families**. Exact duplicate occurrences share a record; short clauses retain context. No fuzzy merging removes qualifiers.
 
 | Workstream | Detailed requirements |
 | :--- | ---: |
 | [Complete Advent of Ascension](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AOA) | 562 |
 | [Beautiful unified studio](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-UX) | 416 |
 | [Authoring and real assets](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-MAKE) | 472 |
-| [Universal conversion engine](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT) | 1073 |
-| [Dependencies and shared operations](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP) | 417 |
+| [Universal conversion engine](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT) | 1075 |
+| [Dependencies and shared operations](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP) | 418 |
 | [Repair and forensics](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-FIX) | 272 |
 | [Native testing and control plane](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-TEST) | 997 |
 | [Performance without loss](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PERF) | 384 |
@@ -22,7 +22,7 @@
 | [Worlds, servers and migration](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-WORLD) | 382 |
 | [AI operator and evidence brain](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-AI) | 323 |
 | [Knowledge and compatibility](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-KNOW) | 155 |
-| [Security, preservation and release](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-SHIP) | 254 |
+| [Security, preservation and release](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-SHIP) | 257 |
 
 ## Source accounting is not semantic certification
 

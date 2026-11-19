@@ -76,4 +76,4 @@ Every source task and binding clause has its own tracked entry, rather than disa
 - [DEP-06 - Staged transactions and concurrent safety](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-06-details): 13 source details.
 - [DEP-07 - Durable jobs and cancellation](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-07-details): 52 source details.
 - [DEP-08 - Adapter proof and truthful failures](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-08-details): 10 source details.
-- [DEP-09 - A/B transfer queues and restart recovery](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-09-details): 57 source details.
+- [DEP-09 - A/B transfer queues and restart recovery](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-DEP#dep-09-details): 58 source details.

@@ -70,11 +70,11 @@
 
 Every source task and binding clause has its own tracked entry, rather than disappearing into the heading above.
 
-- [PORT-01 - Input and source authority](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-01-details): 141 source details.
+- [PORT-01 - Input and source authority](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-01-details): 142 source details.
 - [PORT-02 - Universal semantic representation](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-02-details): 9 source details.
 - [PORT-03 - Live version and toolchain atlas](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-03-details): 139 source details.
 - [PORT-04 - Exact mappings and symbol truth](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-04-details): 66 source details.
-- [PORT-05 - Source migration and semantic repair](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-05-details): 160 source details.
+- [PORT-05 - Source migration and semantic repair](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-05-details): 161 source details.
 - [PORT-06 - Mixin, access and reflection correctness](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-06-details): 70 source details.
 - [PORT-07 - JAR recovery and binary repair](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-07-details): 59 source details.
 - [PORT-08 - Modern and historical build matrix](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-PORT#port-08-details): 63 source details.
