@@ -53,7 +53,7 @@
 Every source task and binding clause has its own tracked entry, rather than disappearing into the heading above.
 
 - [LIB-01 - Broad source-aware discovery](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-01-details): 91 source details.
-- [LIB-02 - Correct premium media and trailers](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-02-details): 81 source details.
+- [LIB-02 - Correct premium media and trailers](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-02-details): 83 source details.
 - [LIB-03 - Real embedded browser](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-03-details): 90 source details.
 - [LIB-04 - Catalog-to-instance bridge](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-04-details): 62 source details.
 - [LIB-05 - Dedicated Favorites workspace](https://github.com/Herbertofury/Enderloom/wiki/Acceptance-LIB#lib-05-details): 140 source details.
